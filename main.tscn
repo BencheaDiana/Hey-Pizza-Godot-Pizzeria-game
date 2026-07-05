@@ -1,0 +1,230 @@
+[gd_scene load_steps=26 format=3 uid="uid://dvgdgi3jrhrvt"]
+
+[ext_resource type="Script" uid="uid://xrvms870x343" path="res://main.gd" id="1_074og"]
+[ext_resource type="PackedScene" uid="uid://djf0r7bbrka36" path="res://building_scene.tscn" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://igvt3eo3hau5" path="res://baking_scene.tscn" id="2_h2yge"]
+[ext_resource type="PackedScene" uid="uid://spkntyalhjal" path="res://start_menu.tscn" id="2_kek77"]
+[ext_resource type="PackedScene" uid="uid://b5urpd1p05a0a" path="res://pause_menu.tscn" id="3_4c57u"]
+[ext_resource type="PackedScene" uid="uid://1ngkqojwo3i8" path="res://serving_scene.tscn" id="4_lquwl"]
+[ext_resource type="PackedScene" uid="uid://putov5ynu503" path="res://order_scene.tscn" id="5_272bh"]
+[ext_resource type="PackedScene" uid="uid://btn0opy8qax50" path="res://table_scene.tscn" id="6_5vw27"]
+[ext_resource type="AudioStream" uid="uid://dbptejv4s2u8b" path="res://Papa's Pizzeria SOUNDTRACK.mp3" id="6_7mycd"]
+[ext_resource type="PackedScene" uid="uid://cutx5hes8py47" path="res://options_scene.tscn" id="9_dg77c"]
+[ext_resource type="PackedScene" uid="uid://c7ojl3w1wld1e" path="res://load_scene.tscn" id="10_ycdy4"]
+[ext_resource type="PackedScene" uid="uid://b2hrdyw6fwbx7" path="res://day_results_scene.tscn" id="11_ycdy4"]
+[ext_resource type="PackedScene" uid="uid://cxarxibv2s5g0" path="res://shop_scene.tscn" id="12_w48qg"]
+[ext_resource type="AudioStream" uid="uid://chua7ollo5fe8" path="res://home_undrtl.mp3" id="15_vivmo"]
+[ext_resource type="PackedScene" uid="uid://s4ividlnhmq6" path="res://saturday_scene.tscn" id="17_sat"]
+[ext_resource type="PackedScene" uid="uid://m3vead0ipbbc" path="res://sunday_scene.tscn" id="18_sun"]
+[ext_resource type="PackedScene" uid="uid://xi6xximl57h3" path="res://achievement_scene.tscn" id="19_ach"]
+[ext_resource type="Texture2D" uid="uid://c0cgabw5i1g5d" path="res://assets/ticket_bar.png" id="hud_rail"]
+[ext_resource type="Texture2D" uid="uid://detat5drp2p3" path="res://assets/bake_station_btn.png" id="nav_bake"]
+[ext_resource type="Texture2D" uid="uid://cwqi1krj8bl38" path="res://assets/stations_bar.png" id="nav_bar"]
+[ext_resource type="Texture2D" uid="uid://c87ap0j4sot3d" path="res://assets/build_station_btn.png" id="nav_build"]
+[ext_resource type="Texture2D" uid="uid://b352ity7rosbp" path="res://assets/order_station_btn.png" id="nav_order"]
+[ext_resource type="Texture2D" uid="uid://c7egvgtqyr1ko" path="res://assets/serve_station_btn.png" id="nav_serve"]
+[ext_resource type="Texture2D" uid="uid://cgjkl6txmkl0q" path="res://assets/pause.png" id="ui_pause"]
+[ext_resource type="Texture2D" uid="uid://b81bdag4vmjbx" path="res://assets/settings.png" id="ui_settings"]
+
+[node name="Main" type="Node"]
+process_mode = 3
+script = ExtResource("1_074og")
+
+[node name="ShopScene" parent="." instance=ExtResource("12_w48qg")]
+
+[node name="StartMenu" parent="." instance=ExtResource("2_kek77")]
+visible = false
+
+[node name="BakingScene" parent="." instance=ExtResource("2_h2yge")]
+
+[node name="BuildingScene" parent="." instance=ExtResource("2_0xm2m")]
+
+[node name="ServingScene" parent="." instance=ExtResource("4_lquwl")]
+visible = false
+
+[node name="OrderScene" parent="." instance=ExtResource("5_272bh")]
+visible = false
+
+[node name="TableScene" parent="." instance=ExtResource("6_5vw27")]
+visible = false
+
+[node name="PauseMenu" parent="." instance=ExtResource("3_4c57u")]
+visible = false
+
+[node name="OptionsScene" parent="." instance=ExtResource("9_dg77c")]
+
+[node name="LoadScene" parent="." instance=ExtResource("10_ycdy4")]
+visible = false
+
+[node name="DayResultsScene" parent="." instance=ExtResource("11_ycdy4")]
+
+[node name="SaturdayScene" parent="." instance=ExtResource("17_sat")]
+visible = false
+
+[node name="SundayScene" parent="." instance=ExtResource("18_sun")]
+visible = false
+
+[node name="AchievementScene" parent="." instance=ExtResource("19_ach")]
+visible = false
+
+[node name="NavBar" type="CanvasLayer" parent="."]
+visible = false
+
+[node name="StationsBar" type="TextureRect" parent="NavBar"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("nav_bar")
+expand_mode = 1
+
+[node name="OrderImg" type="TextureRect" parent="NavBar"]
+offset_left = 320.0
+offset_top = 581.0
+offset_right = 450.0
+offset_bottom = 646.0
+mouse_filter = 2
+texture = ExtResource("nav_order")
+
+[node name="BuildImg" type="TextureRect" parent="NavBar"]
+offset_left = 451.0
+offset_top = 581.0
+offset_right = 581.0
+offset_bottom = 646.0
+mouse_filter = 2
+texture = ExtResource("nav_build")
+
+[node name="BakeImg" type="TextureRect" parent="NavBar"]
+offset_left = 584.0
+offset_top = 581.0
+offset_right = 714.0
+offset_bottom = 646.0
+mouse_filter = 2
+texture = ExtResource("nav_bake")
+
+[node name="ServeImg" type="TextureRect" parent="NavBar"]
+offset_left = 717.0
+offset_top = 581.0
+offset_right = 848.0
+offset_bottom = 646.0
+mouse_filter = 2
+texture = ExtResource("nav_serve")
+
+[node name="OrderBtn" type="Button" parent="NavBar"]
+modulate = Color(1, 1, 1, 0)
+offset_left = 322.0
+offset_top = 583.0
+offset_right = 448.0
+offset_bottom = 643.0
+
+[node name="BuildBtn" type="Button" parent="NavBar"]
+modulate = Color(1, 1, 1, 0)
+offset_left = 454.0
+offset_top = 583.0
+offset_right = 580.0
+offset_bottom = 643.0
+
+[node name="BakeBtn" type="Button" parent="NavBar"]
+modulate = Color(1, 1, 1, 0)
+offset_left = 586.0
+offset_top = 583.0
+offset_right = 712.0
+offset_bottom = 643.0
+
+[node name="ServeBtn" type="Button" parent="NavBar"]
+modulate = Color(1, 1, 1, 0)
+offset_left = 720.0
+offset_top = 583.0
+offset_right = 846.0
+offset_bottom = 643.0
+
+[node name="PauseImg" type="TextureRect" parent="NavBar"]
+offset_left = 33.0
+offset_top = 585.0
+offset_right = 89.0
+offset_bottom = 641.0
+mouse_filter = 2
+texture = ExtResource("ui_pause")
+
+[node name="SettingsImg" type="TextureRect" parent="NavBar"]
+offset_left = 1052.0
+offset_top = 585.0
+offset_right = 1108.0
+offset_bottom = 641.0
+mouse_filter = 2
+texture = ExtResource("ui_settings")
+
+[node name="PauseBtn" type="Button" parent="NavBar"]
+modulate = Color(1, 1, 1, 0)
+offset_left = 36.0
+offset_top = 587.0
+offset_right = 87.0
+offset_bottom = 639.0
+
+[node name="SettingsBtn" type="Button" parent="NavBar"]
+modulate = Color(1, 1, 1, 0)
+offset_left = 1054.0
+offset_top = 587.0
+offset_right = 1105.0
+offset_bottom = 639.0
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+process_mode = 1
+stream = ExtResource("6_7mycd")
+volume_db = 2.219
+pitch_scale = 1.63
+autoplay = true
+parameters/looping = false
+
+[node name="AudioStreamPlayer2D2" type="AudioStreamPlayer2D" parent="."]
+process_mode = 1
+stream = ExtResource("15_vivmo")
+volume_db = -4.248
+autoplay = true
+parameters/looping = false
+
+[node name="OrderHUD" type="CanvasLayer" parent="."]
+visible = false
+
+[node name="TicketRailImg" type="TextureRect" parent="OrderHUD"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("hud_rail")
+expand_mode = 1
+
+[node name="DayLabel" type="Label" parent="OrderHUD"]
+offset_left = 20.0
+offset_top = 64.0
+offset_right = 320.0
+offset_bottom = 200.0
+text = "No active orders"
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="OrderList" type="Control" parent="OrderHUD"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="BellSound" type="AudioStreamPlayer" parent="."]
+process_mode = 1
+
+[node name="GameTimer" type="Timer" parent="."]
+autostart = true
+
+[connection signal="pressed" from="NavBar/OrderBtn" to="." method="_on_order_btn_pressed"]
+[connection signal="pressed" from="NavBar/BuildBtn" to="." method="_on_build_btn_pressed"]
+[connection signal="pressed" from="NavBar/BakeBtn" to="." method="_on_bake_btn_pressed"]
+[connection signal="pressed" from="NavBar/ServeBtn" to="." method="_on_serve_btn_pressed"]
+[connection signal="pressed" from="NavBar/PauseBtn" to="." method="_on_pause_btn_pressed"]
+[connection signal="pressed" from="NavBar/SettingsBtn" to="." method="_on_settings_btn_pressed"]

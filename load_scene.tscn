@@ -1,0 +1,392 @@
+[gd_scene load_steps=15 format=3 uid="uid://c7ojl3w1wld1e"]
+
+[ext_resource type="Script" uid="uid://boaegy2g50pml" path="res://load_scene.gd" id="1_i317i"]
+[ext_resource type="Texture2D" uid="uid://p3eqbkv60qqn" path="res://assets/saves_bg.png" id="2_su8u7"]
+[ext_resource type="Texture2D" uid="uid://djj27xw8o28cs" path="res://assets/save_slot_empty.png" id="4_qq7wf"]
+[ext_resource type="Texture2D" uid="uid://cle2oyi03n0k0" path="res://assets/slot_select.png" id="5_i8mes"]
+[ext_resource type="FontFile" uid="uid://byjpr4xf5275s" path="res://assets/07nikumaru.ttf" id="6_nlott"]
+[ext_resource type="Texture2D" uid="uid://done5g7j4mnq7" path="res://assets/cancel_btn_bake.png" id="7_wg7om"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_gf02y"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_380a7"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2lnj3"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jvkdo"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0jlrb"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_32dwm"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_kah6q"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_p06k6"]
+
+[node name="LoadScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_i317i")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.80784315, 0.7294118, 0.8235294, 1)
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_su8u7")
+expand_mode = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -143.99997
+offset_top = -240.0
+offset_right = -46.0
+offset_bottom = -104.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(3.32, 3.4799998)
+
+[node name="Slot1Btn" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+text = "Slot 1"
+
+[node name="Slot2Btn" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+text = "Slot 2"
+
+[node name="Slot3Btn" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+text = "Slot 3"
+
+[node name="Resume" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+text = "Resume"
+
+[node name="Save_Slot1" type="Area2D" parent="."]
+position = Vector2(-319.9999, 7.6293945e-06)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="Save_Slot" type="Label" parent="Save_Slot1"]
+top_level = true
+offset_left = 168.0
+offset_top = 126.0
+offset_right = 342.0
+offset_bottom = 166.0
+theme_override_colors/font_color = Color(0.8235294, 0.5137255, 0.61960787, 1)
+theme_override_fonts/font = ExtResource("6_nlott")
+theme_override_font_sizes/font_size = 30
+text = "SAVE SLOT"
+
+[node name="Sprite2D" type="Sprite2D" parent="Save_Slot1"]
+position = Vector2(576.00006, 320)
+scale = Vector2(0.67, 0.67)
+texture = ExtResource("4_qq7wf")
+
+[node name="Select" type="Button" parent="Save_Slot1/Sprite2D"]
+offset_left = -143.28372
+offset_top = 226.8658
+offset_right = 401.71628
+offset_bottom = 386.86578
+scale = Vector2(0.52238804, 0.52238804)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_gf02y")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_380a7")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_2lnj3")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_jvkdo")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_0jlrb")
+icon = ExtResource("5_i8mes")
+
+[node name="name" type="Label" parent="Save_Slot1"]
+top_level = true
+offset_left = 168.0
+offset_top = 168.0
+offset_right = 342.0
+offset_bottom = 208.0
+theme_override_colors/font_color = Color(0.8235294, 0.5137255, 0.61960787, 1)
+theme_override_fonts/font = ExtResource("6_nlott")
+theme_override_font_sizes/font_size = 30
+text = "name"
+horizontal_alignment = 1
+
+[node name="Rank" type="Label" parent="Save_Slot1"]
+top_level = true
+offset_left = 160.0
+offset_top = 248.0
+offset_right = 354.0
+offset_bottom = 353.0
+theme_override_colors/font_color = Color(0.9098039, 0.5372549, 0.654902, 1)
+theme_override_colors/font_shadow_color = Color(0.46494907, 0.041865915, 0.32988405, 1)
+theme_override_colors/font_outline_color = Color(0.41957715, 0.1068498, 0.39172798, 1)
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 4
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("6_nlott")
+theme_override_font_sizes/font_size = 50
+text = "RANK
+number"
+horizontal_alignment = 1
+
+[node name="funds" type="Label" parent="Save_Slot1/Rank"]
+top_level = true
+layout_mode = 0
+offset_left = 190.0
+offset_top = 404.0
+offset_right = 364.0
+offset_bottom = 444.0
+scale = Vector2(0.8, 0.8)
+theme_override_colors/font_color = Color(0.5073573, 0.6668857, 0.5512133, 1)
+theme_override_fonts/font = ExtResource("6_nlott")
+theme_override_font_sizes/font_size = 23
+text = "$value funds"
+horizontal_alignment = 1
+
+[node name="points" type="Label" parent="Save_Slot1/Rank"]
+top_level = true
+layout_mode = 0
+offset_left = 190.0
+offset_top = 436.0
+offset_right = 364.0
+offset_bottom = 476.0
+scale = Vector2(0.8, 0.8)
+theme_override_colors/font_color = Color(0.59125704, 0.297088, 0.4054636, 1)
+theme_override_fonts/font = ExtResource("6_nlott")
+theme_override_font_sizes/font_size = 23
+text = "value points"
+horizontal_alignment = 1
+
+[node name="Delete" type="Button" parent="Save_Slot1"]
+offset_left = 670.0
+offset_top = 103.0
+offset_right = 1114.0
+offset_bottom = 543.0
+scale = Vector2(0.0799999, 0.0799999)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_32dwm")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_kah6q")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_p06k6")
+icon = ExtResource("7_wg7om")
+
+[node name="Save_Slot2" type="Area2D" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="Save_Slot2"]
+position = Vector2(576.00006, 320)
+scale = Vector2(0.67, 0.67)
+texture = ExtResource("4_qq7wf")
+
+[node name="Select" type="Button" parent="Save_Slot2/Sprite2D"]
+offset_left = -143.28372
+offset_top = 226.8658
+offset_right = 401.71628
+offset_bottom = 386.86578
+scale = Vector2(0.5223881, 0.5223881)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_gf02y")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_380a7")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_2lnj3")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_jvkdo")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_0jlrb")
+icon = ExtResource("5_i8mes")
+
+[node name="Save_Slot" type="Label" parent="Save_Slot2"]
+top_level = true
+offset_left = 488.0
+offset_top = 126.0
+offset_right = 662.0
+offset_bottom = 166.0
+theme_override_colors/font_color = Color(0.8235294, 0.5137255, 0.61960787, 1)
+theme_override_fonts/font = ExtResource("6_nlott")
+theme_override_font_sizes/font_size = 30
+text = "SAVE SLOT"
+
+[node name="name" type="Label" parent="Save_Slot2"]
+top_level = true
+offset_left = 488.0
+offset_top = 168.0
+offset_right = 662.0
+offset_bottom = 208.0
+theme_override_colors/font_color = Color(0.8235294, 0.5137255, 0.61960787, 1)
+theme_override_fonts/font = ExtResource("6_nlott")
+theme_override_font_sizes/font_size = 30
+text = "name"
+horizontal_alignment = 1
+
+[node name="Rank" type="Label" parent="Save_Slot2"]
+top_level = true
+offset_left = 480.0
+offset_top = 248.0
+offset_right = 674.0
+offset_bottom = 353.0
+theme_override_colors/font_color = Color(0.9098039, 0.5372549, 0.654902, 1)
+theme_override_colors/font_shadow_color = Color(0.46494907, 0.041865915, 0.32988405, 1)
+theme_override_colors/font_outline_color = Color(0.41957715, 0.1068498, 0.39172798, 1)
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 4
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("6_nlott")
+theme_override_font_sizes/font_size = 50
+text = "RANK
+number"
+horizontal_alignment = 1
+
+[node name="funds" type="Label" parent="Save_Slot2/Rank"]
+top_level = true
+layout_mode = 0
+offset_left = 510.0
+offset_top = 404.0
+offset_right = 684.0
+offset_bottom = 444.0
+scale = Vector2(0.8, 0.8)
+theme_override_colors/font_color = Color(0.5073573, 0.6668857, 0.5512133, 1)
+theme_override_fonts/font = ExtResource("6_nlott")
+theme_override_font_sizes/font_size = 23
+text = "$value funds"
+horizontal_alignment = 1
+
+[node name="points" type="Label" parent="Save_Slot2/Rank"]
+top_level = true
+layout_mode = 0
+offset_left = 510.0
+offset_top = 436.0
+offset_right = 684.0
+offset_bottom = 476.0
+scale = Vector2(0.8, 0.8)
+theme_override_colors/font_color = Color(0.59125704, 0.297088, 0.4054636, 1)
+theme_override_fonts/font = ExtResource("6_nlott")
+theme_override_font_sizes/font_size = 23
+text = "value points"
+horizontal_alignment = 1
+
+[node name="Delete" type="Button" parent="Save_Slot2"]
+offset_left = 670.0
+offset_top = 103.0
+offset_right = 1114.0
+offset_bottom = 543.0
+scale = Vector2(0.0799999, 0.0799999)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_32dwm")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_kah6q")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_p06k6")
+icon = ExtResource("7_wg7om")
+
+[node name="Save_Slot3" type="Area2D" parent="."]
+position = Vector2(320, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Save_Slot3"]
+position = Vector2(576.00006, 320)
+scale = Vector2(0.67, 0.67)
+texture = ExtResource("4_qq7wf")
+
+[node name="Select" type="Button" parent="Save_Slot3/Sprite2D"]
+offset_left = -143.28372
+offset_top = 226.8658
+offset_right = 401.71628
+offset_bottom = 386.86578
+scale = Vector2(0.5223881, 0.5223881)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_gf02y")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_380a7")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_2lnj3")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_jvkdo")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_0jlrb")
+icon = ExtResource("5_i8mes")
+
+[node name="Save_Slot" type="Label" parent="Save_Slot3"]
+top_level = true
+offset_left = 808.0
+offset_top = 126.0
+offset_right = 982.0
+offset_bottom = 166.0
+theme_override_colors/font_color = Color(0.8235294, 0.5137255, 0.61960787, 1)
+theme_override_fonts/font = ExtResource("6_nlott")
+theme_override_font_sizes/font_size = 30
+text = "SAVE SLOT"
+
+[node name="name" type="Label" parent="Save_Slot3"]
+top_level = true
+offset_left = 808.0
+offset_top = 168.0
+offset_right = 982.0
+offset_bottom = 208.0
+theme_override_colors/font_color = Color(0.8235294, 0.5137255, 0.61960787, 1)
+theme_override_fonts/font = ExtResource("6_nlott")
+theme_override_font_sizes/font_size = 30
+text = "name"
+horizontal_alignment = 1
+
+[node name="Rank" type="Label" parent="Save_Slot3"]
+top_level = true
+offset_left = 800.0
+offset_top = 248.0
+offset_right = 994.0
+offset_bottom = 353.0
+theme_override_colors/font_color = Color(0.9098039, 0.5372549, 0.654902, 1)
+theme_override_colors/font_shadow_color = Color(0.46494907, 0.041865915, 0.32988405, 1)
+theme_override_colors/font_outline_color = Color(0.41957715, 0.1068498, 0.39172798, 1)
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 4
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("6_nlott")
+theme_override_font_sizes/font_size = 50
+text = "RANK
+number"
+horizontal_alignment = 1
+
+[node name="funds" type="Label" parent="Save_Slot3/Rank"]
+top_level = true
+layout_mode = 0
+offset_left = 830.0
+offset_top = 404.0
+offset_right = 1004.0
+offset_bottom = 444.0
+scale = Vector2(0.8, 0.8)
+theme_override_colors/font_color = Color(0.5073573, 0.6668857, 0.5512133, 1)
+theme_override_fonts/font = ExtResource("6_nlott")
+theme_override_font_sizes/font_size = 23
+text = "$value funds"
+horizontal_alignment = 1
+
+[node name="points" type="Label" parent="Save_Slot3/Rank"]
+top_level = true
+layout_mode = 0
+offset_left = 830.0
+offset_top = 436.0
+offset_right = 1004.0
+offset_bottom = 476.0
+scale = Vector2(0.8, 0.8)
+theme_override_colors/font_color = Color(0.59125704, 0.297088, 0.4054636, 1)
+theme_override_fonts/font = ExtResource("6_nlott")
+theme_override_font_sizes/font_size = 23
+text = "value points"
+horizontal_alignment = 1
+
+[node name="Delete" type="Button" parent="Save_Slot3"]
+offset_left = 670.0
+offset_top = 103.0
+offset_right = 1114.0
+offset_bottom = 543.0
+scale = Vector2(0.0799999, 0.0799999)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_32dwm")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_kah6q")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_p06k6")
+icon = ExtResource("7_wg7om")
+
+[connection signal="pressed" from="VBoxContainer/Slot1Btn" to="." method="_on_slot_1_btn_pressed"]
+[connection signal="pressed" from="VBoxContainer/Slot2Btn" to="." method="_on_slot_2_btn_pressed"]
+[connection signal="pressed" from="VBoxContainer/Slot3Btn" to="." method="_on_slot_3_btn_pressed"]
+[connection signal="pressed" from="VBoxContainer/Resume" to="." method="_on_resume_pressed"]

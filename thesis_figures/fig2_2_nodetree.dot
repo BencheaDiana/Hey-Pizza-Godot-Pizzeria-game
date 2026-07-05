@@ -1,0 +1,26 @@
+digraph nodetree {
+  rankdir=LR; bgcolor="white"; nodesep=0.18; ranksep=1.1;
+  node [fontname="DejaVu Sans", fontsize=10, shape=box, style="rounded,filled", penwidth=1.3, margin="0.14,0.06"];
+  edge [color="#888888", arrowsize=0.7];
+
+  Main [label="Main\n(Node — root)", fillcolor="#D8F3E3", color="#2E7D55", fontsize=12];
+
+  subgraph cluster_st { label="Gameplay stations"; fontname="DejaVu Sans"; fontsize=10; fontcolor="#3D5A80"; style="rounded,dashed"; color="#9DB4D0";
+    Order[label="OrderScene",fillcolor="#E8F0FE",color="#3D5A80"]; Build[label="BuildingScene",fillcolor="#E8F0FE",color="#3D5A80"];
+    Bake[label="BakingScene",fillcolor="#E8F0FE",color="#3D5A80"]; Serve[label="ServingScene",fillcolor="#E8F0FE",color="#3D5A80"];
+    Table[label="TableScene",fillcolor="#E8F0FE",color="#3D5A80"]; }
+  subgraph cluster_flow { label="Day flow"; fontname="DejaVu Sans"; fontsize=10; fontcolor="#2E7D55"; style="rounded,dashed"; color="#9CCBB0";
+    DayResults[label="DayResultsScene",fillcolor="#D8F3E3",color="#2E7D55"]; Shop[label="ShopScene",fillcolor="#D8F3E3",color="#2E7D55"]; }
+  subgraph cluster_menu { label="Menus & overlays"; fontname="DejaVu Sans"; fontsize=10; fontcolor="#7A4F9E"; style="rounded,dashed"; color="#C3A8D6";
+    StartMenu[label="StartMenu",fillcolor="#EFE3F5",color="#7A4F9E"]; LoadScene[label="LoadScene",fillcolor="#EFE3F5",color="#7A4F9E"];
+    Options[label="OptionsScene",fillcolor="#EFE3F5",color="#7A4F9E"]; Pause[label="PauseMenu",fillcolor="#EFE3F5",color="#7A4F9E"];
+    Ach[label="AchievementScene",fillcolor="#EFE3F5",color="#7A4F9E"]; }
+  subgraph cluster_wk { label="Weekend minigames"; fontname="DejaVu Sans"; fontsize=10; fontcolor="#C8633A"; style="rounded,dashed"; color="#E0B29E";
+    Sat[label="SaturdayScene",fillcolor="#FCE1D6",color="#C8633A"]; Sun[label="SundayScene",fillcolor="#FCE1D6",color="#C8633A"]; }
+  subgraph cluster_ui { label="UI layers (CanvasLayer)"; fontname="DejaVu Sans"; fontsize=10; fontcolor="#555555"; style="rounded,dashed"; color="#BBBBBB";
+    NavBar[label="NavBar",fillcolor="#F3F3F5",color="#777777"]; OrderHUD[label="OrderHUD",fillcolor="#F3F3F5",color="#777777"]; }
+  subgraph cluster_aud { label="Audio & timing"; fontname="DejaVu Sans"; fontsize=10; fontcolor="#555555"; style="rounded,dashed"; color="#BBBBBB";
+    Music[label="AudioStreamPlayer2D ×2",fillcolor="#F3F3F5",color="#777777"]; Bell[label="BellSound",fillcolor="#F3F3F5",color="#777777"]; Timer[label="GameTimer",fillcolor="#F3F3F5",color="#777777"]; }
+
+  Main -> {Order Build Bake Serve Table DayResults Shop StartMenu LoadScene Options Pause Ach Sat Sun NavBar OrderHUD Music Bell Timer};
+}

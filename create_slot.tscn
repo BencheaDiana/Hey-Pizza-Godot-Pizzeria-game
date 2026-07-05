@@ -1,0 +1,117 @@
+[gd_scene load_steps=11 format=3 uid="uid://bghdn8yh65ueg"]
+
+[ext_resource type="Script" uid="uid://dtth8dc7ota5q" path="res://create_slot.gd" id="0_script"]
+[ext_resource type="Texture2D" uid="uid://p3eqbkv60qqn" path="res://assets/saves_bg.png" id="1_i28eh"]
+[ext_resource type="FontFile" uid="uid://c2sagd22tfsxq" path="res://assets/Hey Comic.ttf" id="2_waf5k"]
+[ext_resource type="Texture2D" uid="uid://2v3mskvplpre" path="res://assets/enter_name_ticket.png" id="3_gnig1"]
+[ext_resource type="Texture2D" uid="uid://dquyidocxs8el" path="res://assets/enter_name_btn.png" id="4_55mff"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_b82mm"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2hp7b"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_067sn"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_j0cli"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ly7q3"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("0_script")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_i28eh")
+expand_mode = 3
+
+[node name="Create_Slot" type="Area2D" parent="."]
+position = Vector2(-1152, -360)
+
+[node name="Save_Slot" type="Label" parent="Create_Slot"]
+top_level = true
+offset_left = 464.0
+offset_top = 144.0
+offset_right = 713.0
+offset_bottom = 186.0
+theme_override_colors/font_color = Color(0.8235294, 0.5137255, 0.61960787, 1)
+theme_override_fonts/font = ExtResource("2_waf5k")
+theme_override_font_sizes/font_size = 30
+text = "Enter your name:"
+
+[node name="Sprite2D" type="Sprite2D" parent="Create_Slot"]
+position = Vector2(1720, 664)
+texture = ExtResource("3_gnig1")
+
+[node name="name" type="Label" parent="Create_Slot"]
+top_level = true
+offset_left = 496.0
+offset_top = 248.0
+offset_right = 670.0
+offset_bottom = 288.0
+theme_override_colors/font_color = Color(0.8235294, 0.5137255, 0.61960787, 1)
+theme_override_fonts/font = ExtResource("2_waf5k")
+theme_override_font_sizes/font_size = 30
+text = "name"
+horizontal_alignment = 1
+
+[node name="Cancel" type="Button" parent="Create_Slot"]
+offset_left = 1616.0
+offset_top = 832.0
+offset_right = 2161.0
+offset_bottom = 992.0
+scale = Vector2(0.44239295, 0.44239295)
+theme_override_font_sizes/font_size = 106
+theme_override_styles/normal = SubResource("StyleBoxEmpty_b82mm")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_2hp7b")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_067sn")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_j0cli")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_ly7q3")
+icon = ExtResource("4_55mff")
+
+[node name="Label" type="Label" parent="Create_Slot/Cancel"]
+layout_mode = 0
+offset_left = 103.07705
+offset_top = 7.362414
+offset_right = 426.07706
+offset_bottom = 145.36241
+theme_override_fonts/font = ExtResource("2_waf5k")
+theme_override_font_sizes/font_size = 76
+text = "Cancel"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Start" type="Button" parent="Create_Slot"]
+offset_left = 1616.0
+offset_top = 744.0
+offset_right = 2161.0
+offset_bottom = 904.0
+scale = Vector2(0.44239295, 0.44239295)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_b82mm")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_2hp7b")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_067sn")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_j0cli")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_ly7q3")
+icon = ExtResource("4_55mff")
+
+[node name="Label" type="Label" parent="Create_Slot/Start"]
+layout_mode = 0
+offset_left = 62.58254
+offset_top = 7.3626385
+offset_right = 480.58255
+offset_bottom = 145.36264
+theme_override_fonts/font = ExtResource("2_waf5k")
+theme_override_font_sizes/font_size = 76
+text = "Start Game"
+horizontal_alignment = 1
+vertical_alignment = 1

@@ -1,0 +1,300 @@
+[gd_scene load_steps=18 format=3 uid="uid://b2hrdyw6fwbx7"]
+
+[ext_resource type="Script" uid="uid://hl6c83f7ancy" path="res://day_results_scene.gd" id="1_5spvf"]
+[ext_resource type="Texture2D" uid="uid://5ysta7sxiqsi" path="res://assets/results_bg.png" id="2_htp00"]
+[ext_resource type="Texture2D" uid="uid://dquyidocxs8el" path="res://assets/enter_name_btn.png" id="3_sjvcg"]
+[ext_resource type="Texture2D" uid="uid://ccc75vbko067a" path="res://assets/results_points.png" id="3_wsh4m"]
+[ext_resource type="Texture2D" uid="uid://cr6735fwdvyh6" path="res://assets/rank_stars.png" id="4_sjvcg"]
+[ext_resource type="FontFile" uid="uid://byjpr4xf5275s" path="res://assets/07nikumaru.ttf" id="6_jr18q"]
+[ext_resource type="Texture2D" uid="uid://bwav0xirmg5kl" path="res://assets/results_cash.png" id="7_0vat2"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_htp00"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wsh4m"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_sjvcg"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_rkrlr"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jr18q"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0vat2"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_pss44"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0lnhg"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_v20y2"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_1uc60"]
+
+[node name="DayResultsScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5spvf")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.9, 0.87, 0.98, 1)
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_htp00")
+expand_mode = 1
+
+[node name="ShopBtn" type="Button" parent="."]
+layout_mode = 0
+offset_left = 244.99998
+offset_top = 543.0
+offset_right = 827.0
+offset_bottom = 698.0
+scale = Vector2(0.36, 0.36)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_htp00")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_wsh4m")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_sjvcg")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_rkrlr")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_jr18q")
+icon = ExtResource("3_sjvcg")
+flat = true
+icon_alignment = 1
+
+[node name="Label" type="Label" parent="ShopBtn"]
+layout_mode = 0
+offset_left = 175.00005
+offset_top = 33.333336
+offset_right = 389.00006
+offset_bottom = 151.33334
+theme_override_fonts/font = ExtResource("6_jr18q")
+theme_override_font_sizes/font_size = 86
+text = "Shop"
+horizontal_alignment = 1
+
+[node name="NextDayBtn" type="Button" parent="."]
+layout_mode = 0
+offset_left = 738.0
+offset_top = 543.0
+offset_right = 1350.0
+offset_bottom = 698.0
+scale = Vector2(0.36, 0.36)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_0vat2")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_pss44")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_0lnhg")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_v20y2")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_1uc60")
+icon = ExtResource("3_sjvcg")
+flat = true
+
+[node name="Label" type="Label" parent="NextDayBtn"]
+layout_mode = 0
+offset_left = 61.111153
+offset_top = 33.333336
+offset_right = 482.11115
+offset_bottom = 151.33334
+theme_override_fonts/font = ExtResource("6_jr18q")
+theme_override_font_sizes/font_size = 86
+text = "Next Day"
+horizontal_alignment = 1
+
+[node name="results_points" type="Sprite2D" parent="."]
+position = Vector2(828, 297.06003)
+scale = Vector2(0.84000003, 0.84000003)
+texture = ExtResource("3_wsh4m")
+
+[node name="todays_points" type="Label" parent="results_points"]
+offset_left = -155.95238
+offset_top = -216.73811
+offset_right = 167.04762
+offset_bottom = -187.73811
+theme_override_colors/font_color = Color(0.21176471, 0.28235295, 0.28235295, 1)
+theme_override_fonts/font = ExtResource("6_jr18q")
+theme_override_font_sizes/font_size = 21
+text = "TODAY'S CUSTOMER POINTS:"
+horizontal_alignment = 1
+
+[node name="value" type="Label" parent="results_points/todays_points"]
+layout_mode = 0
+offset_left = 67.85717
+offset_top = 16.666674
+offset_right = 197.85718
+offset_bottom = 45.666676
+scale = Vector2(1.2204199, 1.2204199)
+theme_override_colors/font_color = Color(0.6242306, 0.31162512, 0.44619983, 1)
+theme_override_fonts/font = ExtResource("6_jr18q")
+theme_override_font_sizes/font_size = 21
+text = "value"
+horizontal_alignment = 1
+
+[node name="total_points" type="Label" parent="results_points"]
+offset_left = -107.14287
+offset_top = -132.21431
+offset_right = 64.85713
+offset_bottom = -103.21431
+scale = Vector2(1.3279946, 1.3279946)
+theme_override_colors/font_color = Color(0.21176471, 0.28235295, 0.28235295, 1)
+theme_override_fonts/font = ExtResource("6_jr18q")
+theme_override_font_sizes/font_size = 21
+text = "TOTAL POINTS:"
+horizontal_alignment = 1
+
+[node name="value" type="Label" parent="results_points/total_points"]
+layout_mode = 0
+offset_top = 17.032484
+offset_right = 130.0
+offset_bottom = 46.032486
+scale = Vector2(1.2204199, 1.2204199)
+theme_override_colors/font_color = Color(0.6242306, 0.31162512, 0.44619983, 1)
+theme_override_fonts/font = ExtResource("6_jr18q")
+theme_override_font_sizes/font_size = 21
+text = "value"
+horizontal_alignment = 1
+
+[node name="RANK" type="Label" parent="results_points"]
+offset_left = -64.28574
+offset_top = 9.452345
+offset_right = 65.71426
+offset_bottom = 50.452347
+theme_override_colors/font_color = Color(0.8117647, 0.32941177, 0.5019608, 1)
+theme_override_colors/font_shadow_color = Color(0.29780445, 0.07890763, 0.16219819, 1)
+theme_override_colors/font_outline_color = Color(0.29780445, 0.07890763, 0.16219819, 1)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 10
+theme_override_constants/shadow_outline_size = 7
+theme_override_fonts/font = ExtResource("6_jr18q")
+theme_override_font_sizes/font_size = 40
+text = "RANK"
+horizontal_alignment = 1
+
+[node name="rank_stars" type="Sprite2D" parent="results_points/RANK"]
+position = Vector2(64.285736, 40.47619)
+scale = Vector2(0.38268375, 0.38268375)
+texture = ExtResource("4_sjvcg")
+
+[node name="value" type="Label" parent="results_points/RANK"]
+layout_mode = 0
+offset_left = -3.33786e-05
+offset_top = 50.000015
+offset_right = 129.99997
+offset_bottom = 107.000015
+theme_override_colors/font_color = Color(0.8117647, 0.32941177, 0.5019608, 1)
+theme_override_colors/font_shadow_color = Color(0.29780445, 0.07890763, 0.16219819, 1)
+theme_override_colors/font_outline_color = Color(0.29780445, 0.07890763, 0.16219819, 1)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 10
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("6_jr18q")
+theme_override_font_sizes/font_size = 56
+text = "X"
+horizontal_alignment = 1
+
+[node name="results_cash" type="Sprite2D" parent="."]
+position = Vector2(345, 297.06003)
+scale = Vector2(0.84, 0.84)
+texture = ExtResource("7_0vat2")
+
+[node name="todays_tips" type="Label" parent="results_cash"]
+offset_left = -80.952385
+offset_top = -216.73813
+offset_right = 83.047615
+offset_bottom = -187.73813
+theme_override_colors/font_color = Color(0.21176471, 0.28235295, 0.28235295, 1)
+theme_override_fonts/font = ExtResource("6_jr18q")
+theme_override_font_sizes/font_size = 21
+text = "TODAY'S TIPS:"
+horizontal_alignment = 1
+
+[node name="value" type="Label" parent="results_cash/todays_tips"]
+layout_mode = 0
+offset_top = 16.666674
+offset_right = 130.0
+offset_bottom = 45.666676
+scale = Vector2(1.2204199, 1.2204199)
+theme_override_colors/font_color = Color(0.16470589, 0.50980395, 0.22352941, 1)
+theme_override_fonts/font = ExtResource("6_jr18q")
+theme_override_font_sizes/font_size = 21
+text = "value"
+horizontal_alignment = 1
+
+[node name="total_tips" type="Label" parent="results_cash"]
+offset_left = -100.0
+offset_top = -132.21436
+offset_right = 63.0
+offset_bottom = -103.214355
+scale = Vector2(1.3279946, 1.3279946)
+theme_override_colors/font_color = Color(0.21176471, 0.28235295, 0.28235295, 1)
+theme_override_fonts/font = ExtResource("6_jr18q")
+theme_override_font_sizes/font_size = 21
+text = "TOTAL FUNDS:"
+horizontal_alignment = 1
+
+[node name="value" type="Label" parent="results_cash/total_tips"]
+layout_mode = 0
+offset_left = -7.17158
+offset_top = 17.03251
+offset_right = 122.82842
+offset_bottom = 46.032513
+scale = Vector2(1.2204199, 1.2204199)
+theme_override_colors/font_color = Color(0.16470589, 0.50980395, 0.22352941, 1)
+theme_override_fonts/font = ExtResource("6_jr18q")
+theme_override_font_sizes/font_size = 21
+text = "value"
+horizontal_alignment = 1
+
+[node name="weekly_pay" type="Label" parent="results_cash"]
+offset_left = -130.9524
+offset_top = 9.452343
+offset_right = 127.04761
+offset_bottom = 50.452343
+theme_override_colors/font_color = Color(0.21176471, 0.28235295, 0.28235295, 1)
+theme_override_fonts/font = ExtResource("6_jr18q")
+theme_override_font_sizes/font_size = 40
+text = "weekly pay:"
+horizontal_alignment = 1
+
+[node name="value" type="Label" parent="results_cash/weekly_pay"]
+layout_mode = 0
+offset_left = 61.904766
+offset_top = 49.999985
+offset_right = 191.90477
+offset_bottom = 106.999985
+theme_override_colors/font_color = Color(0.40292013, 0.80416244, 0.68431556, 1)
+theme_override_colors/font_shadow_color = Color(0.09837609, 0.3317744, 0.13746035, 1)
+theme_override_colors/font_outline_color = Color(0.09837609, 0.3317744, 0.13746035, 1)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 10
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("6_jr18q")
+theme_override_font_sizes/font_size = 56
+text = "X"
+horizontal_alignment = 1
+
+[node name="payday" type="Label" parent="results_cash"]
+offset_left = -141.66667
+offset_top = 174.92859
+offset_right = 83.33333
+offset_bottom = 203.92859
+scale = Vector2(1.3279946, 1.3279946)
+theme_override_colors/font_color = Color(0.30588236, 0.50980395, 0.22352941, 1)
+theme_override_fonts/font = ExtResource("6_jr18q")
+theme_override_font_sizes/font_size = 21
+text = "payday in x days!"
+horizontal_alignment = 1
+
+[connection signal="pressed" from="ShopBtn" to="." method="_on_shop_btn_pressed"]
+[connection signal="pressed" from="NextDayBtn" to="." method="_on_next_day_btn_pressed"]

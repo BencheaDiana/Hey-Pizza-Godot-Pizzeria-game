@@ -1,0 +1,202 @@
+[gd_scene load_steps=17 format=3 uid="uid://s4ividlnhmq6"]
+
+[ext_resource type="Script" uid="uid://bxmpio4q22n0y" path="res://saturday_scene.gd" id="0_satscript"]
+[ext_resource type="Texture2D" uid="uid://cnj334d7dnwlr" path="res://assets/saturday_bg.png" id="1_5p1ys"]
+[ext_resource type="Texture2D" uid="uid://dfn0h32710arv" path="res://assets/saturday_pavement.png" id="2_edsig"]
+[ext_resource type="FontFile" uid="uid://byjpr4xf5275s" path="res://assets/07nikumaru.ttf" id="3_41owp"]
+[ext_resource type="Texture2D" uid="uid://c05kvk8ho33ph" path="res://assets/start_game_btn.png" id="4_3i88u"]
+[ext_resource type="Texture2D" uid="uid://tl3uchrtap4f" path="res://assets/obstacle_big.png" id="5_ou16y"]
+[ext_resource type="Texture2D" uid="uid://bqrua6472wytq" path="res://assets/oil_spill.png" id="6_iofou"]
+[ext_resource type="Texture2D" uid="uid://f4a3n4emdho0" path="res://assets/saturday_finish.png" id="6_krnxd"]
+[ext_resource type="Texture2D" uid="uid://cgnroelj1x8kk" path="res://assets/bird_down.png" id="7_krnxd"]
+[ext_resource type="Texture2D" uid="uid://cn12scpfvy22p" path="res://assets/saturday_loss.png" id="7_s47gb"]
+[ext_resource type="Texture2D" uid="uid://c7nd1m08owpe" path="res://assets/saturday_run1.png" id="8_ktosu"]
+[ext_resource type="Texture2D" uid="uid://xxldio45i6aq" path="res://assets/bird_up.png" id="8_s47gb"]
+[ext_resource type="Texture2D" uid="uid://srfcfvkg330k" path="res://assets/saturday_run2.png" id="9_ap4ed"]
+[ext_resource type="Texture2D" uid="uid://kol2xh73tsus" path="res://assets/saturday_pizza.png" id="10_rbnp1"]
+[ext_resource type="Texture2D" uid="uid://056q503yqexa" path="res://assets/saturday_house.png" id="15_s47gb"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_s5n3i"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_krnxd")
+}],
+"loop": true,
+"name": &"finish",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_s47gb")
+}],
+"loop": true,
+"name": &"loss",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.5,
+"texture": ExtResource("8_ktosu")
+}, {
+"duration": 1.5,
+"texture": ExtResource("9_ap4ed")
+}],
+"loop": true,
+"name": &"run",
+"speed": 5.0
+}]
+
+[node name="SaturdayScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("0_satscript")
+
+[node name="bg" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_5p1ys")
+expand_mode = 3
+
+[node name="GndA" type="Sprite2D" parent="."]
+position = Vector2(576, 552)
+scale = Vector2(0.9, 0.9)
+texture = ExtResource("2_edsig")
+
+[node name="GndB" type="Sprite2D" parent="."]
+position = Vector2(1728, 552)
+scale = Vector2(0.9, 0.9)
+texture = ExtResource("2_edsig")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 32.0
+offset_right = 650.0
+offset_bottom = 244.0
+scale = Vector2(0.68, 0.68)
+theme_override_colors/font_color = Color(0.8745098, 0.8392157, 0.827451, 1)
+theme_override_colors/font_shadow_color = Color(0.36862746, 0.34901962, 0.3372549, 1)
+theme_override_colors/font_outline_color = Color(0.32156864, 0.29803923, 0.28627452, 1)
+theme_override_constants/shadow_offset_x = 11
+theme_override_constants/shadow_offset_y = 11
+theme_override_constants/outline_size = 45
+theme_override_constants/shadow_outline_size = 26
+theme_override_fonts/font = ExtResource("3_41owp")
+theme_override_font_sizes/font_size = 76
+text = "Score"
+vertical_alignment = 1
+
+[node name="character" type="AnimatedSprite2D" parent="."]
+visible = false
+position = Vector2(144, 421)
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_s5n3i")
+animation = &"run"
+flip_h = true
+
+[node name="SaturdayPizza" type="Sprite2D" parent="character"]
+visible = false
+position = Vector2(57.142807, -11.42865)
+scale = Vector2(1.0285714, 1.0285714)
+texture = ExtResource("10_rbnp1")
+flip_h = true
+
+[node name="SaturdayHouse" type="Sprite2D" parent="."]
+position = Vector2(1398, 286)
+texture = ExtResource("15_s47gb")
+
+[node name="ObstacleBig" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(344, 452.00003)
+scale = Vector2(0.4800024, 0.4800024)
+texture = ExtResource("5_ou16y")
+
+[node name="OilSpill" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(858, 528)
+scale = Vector2(0.53027976, 0.53027976)
+texture = ExtResource("6_iofou")
+
+[node name="BirdDown" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(856, 208.00005)
+scale = Vector2(0.625559, 0.7015962)
+texture = ExtResource("7_krnxd")
+
+[node name="BirdUp" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(776, 208.00002)
+scale = Vector2(0.625559, 0.7015962)
+texture = ExtResource("8_s47gb")
+
+[node name="Overlay" type="ColorRect" parent="."]
+modulate = Color(1, 1, 1, 0.57600003)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.6721999, 0.52193385, 0.44557852, 1)
+
+[node name="Title" type="Label" parent="."]
+layout_mode = 0
+offset_left = 239.99998
+offset_top = 72.0
+offset_right = 1076.0
+offset_bottom = 230.0
+scale = Vector2(0.72, 0.72)
+theme_override_colors/font_color = Color(0.87455684, 0.8389701, 0.827222, 1)
+theme_override_colors/font_shadow_color = Color(0.32086813, 0.29748532, 0.28707156, 1)
+theme_override_colors/font_outline_color = Color(0.368734, 0.3491902, 0.33715135, 1)
+theme_override_constants/line_spacing = 2
+theme_override_constants/shadow_offset_x = 6
+theme_override_constants/shadow_offset_y = 9
+theme_override_constants/outline_size = 32
+theme_override_constants/shadow_outline_size = 31
+theme_override_fonts/font = ExtResource("3_41owp")
+theme_override_font_sizes/font_size = 116
+text = "Saturday Run"
+horizontal_alignment = 1
+
+[node name="Stats" type="Label" parent="."]
+layout_mode = 0
+offset_left = 96.0
+offset_top = 224.0
+offset_right = 1056.0
+offset_bottom = 329.0
+theme_override_fonts/font = ExtResource("3_41owp")
+theme_override_font_sizes/font_size = 41
+text = "score: x meters ran: x coins: x"
+horizontal_alignment = 1
+
+[node name="Start" type="Button" parent="."]
+layout_mode = 0
+offset_left = 384.0
+offset_top = 472.0
+offset_right = 951.0
+offset_bottom = 594.0
+scale = Vector2(0.7056043, 0.7056043)
+icon = ExtResource("4_3i88u")
+flat = true
+
+[node name="Start" type="Label" parent="Start"]
+layout_mode = 0
+offset_left = 170.06696
+offset_top = 1.5258789e-05
+offset_right = 465.067
+offset_bottom = 158.00002
+scale = Vector2(0.72, 0.72)
+theme_override_fonts/font = ExtResource("3_41owp")
+theme_override_font_sizes/font_size = 81
+text = "Start"
+horizontal_alignment = 1
+vertical_alignment = 1

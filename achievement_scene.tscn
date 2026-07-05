@@ -1,0 +1,233 @@
+[gd_scene load_steps=10 format=3 uid="uid://xi6xximl57h3"]
+
+[ext_resource type="Script" uid="uid://cfiofrldpjfr1" path="res://achievement_scene.gd" id="0_achscript"]
+[ext_resource type="Texture2D" uid="uid://dtq7qruwcfhuh" path="res://assets/achievements_bg.png" id="1_opabt"]
+[ext_resource type="Texture2D" uid="uid://dgssw0umucech" path="res://assets/aloha_achievement.png" id="2_ugc78"]
+[ext_resource type="Texture2D" uid="uid://cwsdsbj0d2der" path="res://assets/chef_achievement.png" id="3_6l7xg"]
+[ext_resource type="Texture2D" uid="uid://d05qj73a5kh6d" path="res://assets/dough_achievement.png" id="4_awhpx"]
+[ext_resource type="Texture2D" uid="uid://b2opjq0srndte" path="res://assets/oven_achievement.png" id="5_0tokv"]
+[ext_resource type="FontFile" uid="uid://byjpr4xf5275s" path="res://assets/07nikumaru.ttf" id="6_6l7xg"]
+[ext_resource type="FontFile" uid="uid://c2sagd22tfsxq" path="res://assets/Hey Comic.ttf" id="7_awhpx"]
+[ext_resource type="Texture2D" uid="uid://dquyidocxs8el" path="res://assets/enter_name_btn.png" id="9_0tokv"]
+
+[node name="AchievementScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("0_achscript")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_opabt")
+expand_mode = 3
+
+[node name="AlohaAchievement" type="Sprite2D" parent="."]
+position = Vector2(195, 237)
+texture = ExtResource("2_ugc78")
+
+[node name="ChefAchievement" type="Sprite2D" parent="."]
+position = Vector2(191, 389)
+texture = ExtResource("3_6l7xg")
+
+[node name="DoughAchievement" type="Sprite2D" parent="."]
+position = Vector2(188, 558)
+texture = ExtResource("4_awhpx")
+
+[node name="OvenAchievement" type="Sprite2D" parent="."]
+position = Vector2(681, 158)
+texture = ExtResource("5_0tokv")
+
+[node name="gray" type="Sprite2D" parent="."]
+modulate = Color(0.30980393, 0.30980393, 0.30980393, 0.28235295)
+position = Vector2(683, 317)
+texture = ExtResource("3_6l7xg")
+
+[node name="gray2" type="Sprite2D" parent="."]
+modulate = Color(0.30980393, 0.30980393, 0.30980393, 0.28235295)
+position = Vector2(686, 478)
+texture = ExtResource("3_6l7xg")
+
+[node name="value" type="Label" parent="."]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 98.0
+offset_right = 531.0
+offset_bottom = 155.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.080047555, 0.19705716, 0.15604168, 1)
+theme_override_colors/font_outline_color = Color(0.08406291, 0.19727734, 0.14765996, 1)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 10
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("6_6l7xg")
+theme_override_font_sizes/font_size = 36
+text = "Achievements"
+horizontal_alignment = 1
+
+[node name="LabelAloha" type="Label" parent="."]
+layout_mode = 0
+offset_left = 199.0
+offset_top = 136.0
+offset_right = 502.0
+offset_bottom = 254.0
+theme_override_colors/font_color = Color(0.4455859, 0.33365476, 0.3405878, 1)
+theme_override_fonts/font = ExtResource("7_awhpx")
+theme_override_font_sizes/font_size = 36
+text = "Aloha chief"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LabelAloha" type="Label" parent="LabelAloha"]
+layout_mode = 0
+offset_left = 57.0
+offset_top = 44.0
+offset_right = 360.0
+offset_bottom = 162.0
+theme_override_colors/font_color = Color(0.4455859, 0.33365476, 0.3405878, 1)
+theme_override_fonts/font = ExtResource("6_6l7xg")
+theme_override_font_sizes/font_size = 20
+text = "Combine ham and pineapple 20 times"
+vertical_alignment = 1
+autowrap_mode = 3
+justification_flags = 171
+
+[node name="LabelMaster" type="Label" parent="."]
+layout_mode = 0
+offset_left = 206.0
+offset_top = 300.0
+offset_right = 509.0
+offset_bottom = 418.0
+theme_override_colors/font_color = Color(0.4455859, 0.33365476, 0.3405878, 1)
+theme_override_fonts/font = ExtResource("7_awhpx")
+theme_override_font_sizes/font_size = 36
+text = "Master chef"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LabelAloha" type="Label" parent="LabelMaster"]
+layout_mode = 0
+offset_left = 47.0
+offset_top = 44.0
+offset_right = 350.0
+offset_bottom = 162.0
+theme_override_colors/font_color = Color(0.4455859, 0.33365476, 0.3405878, 1)
+theme_override_fonts/font = ExtResource("6_6l7xg")
+theme_override_font_sizes/font_size = 20
+text = "Serve 25 perfect orders"
+vertical_alignment = 1
+autowrap_mode = 3
+justification_flags = 171
+
+[node name="LabelDough" type="Label" parent="."]
+layout_mode = 0
+offset_left = 189.0
+offset_top = 463.0
+offset_right = 492.0
+offset_bottom = 581.0
+theme_override_colors/font_color = Color(0.4455859, 0.33365476, 0.3405878, 1)
+theme_override_fonts/font = ExtResource("7_awhpx")
+theme_override_font_sizes/font_size = 36
+text = "Got dough"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LabelAloha" type="Label" parent="LabelDough"]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 47.0
+offset_right = 367.0
+offset_bottom = 165.0
+theme_override_colors/font_color = Color(0.4455859, 0.33365476, 0.3405878, 1)
+theme_override_fonts/font = ExtResource("6_6l7xg")
+theme_override_font_sizes/font_size = 20
+text = "Have $1000 in funds"
+vertical_alignment = 1
+autowrap_mode = 3
+justification_flags = 171
+
+[node name="LabelOven" type="Label" parent="."]
+layout_mode = 0
+offset_left = 690.0
+offset_top = 62.0
+offset_right = 993.0
+offset_bottom = 180.0
+theme_override_colors/font_color = Color(0.4455859, 0.33365476, 0.3405878, 1)
+theme_override_fonts/font = ExtResource("7_awhpx")
+theme_override_font_sizes/font_size = 36
+text = "Overcooked"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LabelAloha" type="Label" parent="LabelOven"]
+layout_mode = 0
+offset_left = 54.0
+offset_top = 36.0
+offset_right = 357.0
+offset_bottom = 154.0
+theme_override_colors/font_color = Color(0.4455859, 0.33365476, 0.3405878, 1)
+theme_override_fonts/font = ExtResource("6_6l7xg")
+theme_override_font_sizes/font_size = 20
+text = "Overcook 50"
+vertical_alignment = 1
+autowrap_mode = 3
+justification_flags = 171
+
+[node name="TBD" type="Label" parent="."]
+layout_mode = 0
+offset_left = 690.0
+offset_top = 220.0
+offset_right = 993.0
+offset_bottom = 338.0
+theme_override_colors/font_color = Color(0.4455859, 0.33365476, 0.3405878, 1)
+theme_override_fonts/font = ExtResource("7_awhpx")
+theme_override_font_sizes/font_size = 36
+text = "Coming soon"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TBD2" type="Label" parent="."]
+layout_mode = 0
+offset_left = 690.0
+offset_top = 374.0
+offset_right = 993.0
+offset_bottom = 492.0
+theme_override_colors/font_color = Color(0.4455859, 0.33365476, 0.3405878, 1)
+theme_override_fonts/font = ExtResource("7_awhpx")
+theme_override_font_sizes/font_size = 36
+text = "Coming Soon"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BackBtn" type="Button" parent="."]
+layout_mode = 0
+offset_left = 826.0
+offset_top = 541.0
+offset_right = 1431.0
+offset_bottom = 696.0
+scale = Vector2(0.34, 0.38434783)
+text = "
+"
+icon = ExtResource("9_0tokv")
+flat = true
+
+[node name="Label" type="Label" parent="BackBtn"]
+layout_mode = 0
+offset_left = 134.0
+offset_top = 21.153845
+offset_right = 437.0
+offset_bottom = 139.15384
+theme_override_fonts/font = ExtResource("7_awhpx")
+theme_override_font_sizes/font_size = 86
+text = "back"
+horizontal_alignment = 1
+
+[connection signal="pressed" from="BackBtn" to="." method="_on_back_btn_pressed"]

@@ -1,0 +1,148 @@
+[gd_scene load_steps=5 format=3 uid="uid://cutx5hes8py47"]
+
+[ext_resource type="Script" uid="uid://bmmjse2dbgi06" path="res://options_scene.gd" id="1_0teex"]
+[ext_resource type="Texture2D" uid="uid://dveqod0xwbbe1" path="res://assets/settings_bg.png" id="2_60ul4"]
+[ext_resource type="Texture2D" uid="uid://dquyidocxs8el" path="res://assets/enter_name_btn.png" id="3_07wn4"]
+[ext_resource type="FontFile" uid="uid://byjpr4xf5275s" path="res://assets/07nikumaru.ttf" id="4_0jhj2"]
+
+[node name="OptionsScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_0teex")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_60ul4")
+expand_mode = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -164.0
+offset_top = -91.999985
+offset_right = 375.0
+offset_bottom = 540.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.65, 0.65)
+
+[node name="MusicBtn" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+toggle_mode = true
+icon = ExtResource("3_07wn4")
+flat = true
+
+[node name="Buy" type="Label" parent="VBoxContainer/MusicBtn"]
+layout_mode = 0
+offset_left = -24.615417
+offset_top = 16.92302
+offset_right = 811.3846
+offset_bottom = 174.92302
+scale = Vector2(0.72, 0.72)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.54509807, 0.45882353, 0.5647059, 1)
+theme_override_constants/line_spacing = 2
+theme_override_constants/shadow_offset_x = 6
+theme_override_constants/shadow_offset_y = 9
+theme_override_constants/outline_size = 17
+theme_override_constants/shadow_outline_size = 31
+theme_override_fonts/font = ExtResource("4_0jhj2")
+theme_override_font_sizes/font_size = 95
+text = "Mute Music"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SfxBtn" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+toggle_mode = true
+icon = ExtResource("3_07wn4")
+flat = true
+
+[node name="Buy" type="Label" parent="VBoxContainer/SfxBtn"]
+layout_mode = 0
+offset_left = -24.615417
+offset_top = 16.92302
+offset_right = 811.3846
+offset_bottom = 174.92302
+scale = Vector2(0.72, 0.72)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.54509807, 0.45882353, 0.5647059, 1)
+theme_override_constants/line_spacing = 2
+theme_override_constants/shadow_offset_x = 6
+theme_override_constants/shadow_offset_y = 9
+theme_override_constants/outline_size = 17
+theme_override_constants/shadow_outline_size = 31
+theme_override_fonts/font = ExtResource("4_0jhj2")
+theme_override_font_sizes/font_size = 95
+text = "Mute SFX"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SaveBtn" type="Button" parent="VBoxContainer"]
+visible = false
+layout_mode = 2
+icon = ExtResource("3_07wn4")
+flat = true
+
+[node name="Buy" type="Label" parent="VBoxContainer/SaveBtn"]
+layout_mode = 0
+offset_left = -24.615417
+offset_top = 16.92302
+offset_right = 811.3846
+offset_bottom = 174.92302
+scale = Vector2(0.72, 0.72)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.54509807, 0.45882353, 0.5647059, 1)
+theme_override_constants/line_spacing = 2
+theme_override_constants/shadow_offset_x = 6
+theme_override_constants/shadow_offset_y = 9
+theme_override_constants/outline_size = 17
+theme_override_constants/shadow_outline_size = 31
+theme_override_fonts/font = ExtResource("4_0jhj2")
+theme_override_font_sizes/font_size = 95
+text = "Mute Music"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Back" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+icon = ExtResource("3_07wn4")
+flat = true
+
+[node name="Buy" type="Label" parent="VBoxContainer/Back"]
+layout_mode = 0
+offset_left = -24.615417
+offset_top = 16.92302
+offset_right = 811.3846
+offset_bottom = 174.92302
+scale = Vector2(0.72, 0.72)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.54509807, 0.45882353, 0.5647059, 1)
+theme_override_constants/line_spacing = 2
+theme_override_constants/shadow_offset_x = 6
+theme_override_constants/shadow_offset_y = 9
+theme_override_constants/outline_size = 17
+theme_override_constants/shadow_outline_size = 31
+theme_override_fonts/font = ExtResource("4_0jhj2")
+theme_override_font_sizes/font_size = 95
+text = "Back"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="toggled" from="VBoxContainer/MusicBtn" to="." method="_on_music_btn_toggled"]
+[connection signal="toggled" from="VBoxContainer/SfxBtn" to="." method="_on_sfx_btn_toggled"]
+[connection signal="pressed" from="VBoxContainer/SaveBtn" to="." method="_on_save_btn_pressed"]
+[connection signal="pressed" from="VBoxContainer/Back" to="." method="_on_back_pressed"]

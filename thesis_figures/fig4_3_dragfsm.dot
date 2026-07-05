@@ -1,0 +1,17 @@
+digraph dragfsm {
+  rankdir=LR; bgcolor="white"; nodesep=0.5; ranksep=1.0;
+  node [fontname="DejaVu Sans", fontsize=11, shape=box, style="rounded,filled", penwidth=1.5, margin="0.20,0.11"];
+  edge [fontname="DejaVu Sans", fontsize=9, color="#555555"];
+
+  start [shape=circle, label="", width=0.22, style=filled, fillcolor="#2E7D55", color="#2E7D55"];
+  Idle     [label="Idle",     fillcolor="#E8F0FE", color="#3D5A80"];
+  Pressing [label="Pressing", fillcolor="#E8F0FE", color="#3D5A80"];
+  Dragging [label="Dragging", fillcolor="#F6C667", color="#B5731A", penwidth=2.2];
+
+  start    -> Idle;
+  Idle     -> Pressing [label="mouse button pressed\n(_can_drag)"];
+  Pressing -> Dragging [label="moved > DRAG_THRESHOLD\n / _on_drag_start()"];
+  Pressing -> Idle     [label="released before threshold\n / _on_tap()", style=dashed];
+  Dragging -> Dragging [label="mouse motion\n / _on_drag_move()"];
+  Dragging -> Idle     [label="released\n / _on_drop()", color="#2E7D55"];
+}

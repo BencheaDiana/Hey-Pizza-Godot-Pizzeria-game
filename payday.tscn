@@ -1,0 +1,95 @@
+[gd_scene load_steps=5 format=3 uid="uid://dtkjngu4m78jq"]
+
+[ext_resource type="Texture2D" uid="uid://b4dyu4c26nny" path="res://assets/payday.png" id="1_g6yep"]
+[ext_resource type="FontFile" uid="uid://byjpr4xf5275s" path="res://assets/07nikumaru.ttf" id="2_nsrqg"]
+[ext_resource type="Texture2D" uid="uid://dquyidocxs8el" path="res://assets/enter_name_btn.png" id="3_btn"]
+[ext_resource type="Script" path="res://payday.gd" id="4_payscript"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_pd1"]
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_pd2"]
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_pd3"]
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_pd4"]
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_pd5"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("4_payscript")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_g6yep")
+expand_mode = 1
+
+[node name="Pay_day" type="Label" parent="TextureRect"]
+layout_mode = 0
+offset_left = 282.0
+offset_top = 252.0
+offset_right = 889.0
+offset_bottom = 383.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.2281138, 0.459691, 0.25389478, 1)
+theme_override_colors/font_outline_color = Color(0.2281138, 0.459691, 0.25389478, 1)
+theme_override_constants/shadow_offset_x = 7
+theme_override_constants/shadow_offset_y = 7
+theme_override_constants/outline_size = 20
+theme_override_constants/shadow_outline_size = 20
+theme_override_fonts/font = ExtResource("2_nsrqg")
+theme_override_font_sizes/font_size = 130
+text = "Pay day!"
+horizontal_alignment = 1
+
+[node name="value_lbl" type="Label" parent="TextureRect/Pay_day"]
+layout_mode = 0
+offset_left = -12.0
+offset_top = 131.0
+offset_right = 553.0
+offset_bottom = 192.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.2281138, 0.459691, 0.25389478, 1)
+theme_override_colors/font_outline_color = Color(0.2281138, 0.459691, 0.25389478, 1)
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 5
+theme_override_constants/outline_size = 12
+theme_override_constants/shadow_outline_size = 14
+theme_override_fonts/font = ExtResource("2_nsrqg")
+theme_override_font_sizes/font_size = 60
+text = "+ $value"
+horizontal_alignment = 1
+
+[node name="NextDayBtn" type="Button" parent="."]
+layout_mode = 0
+offset_left = 471.0
+offset_top = 543.0
+offset_right = 1054.0
+offset_bottom = 698.0
+scale = Vector2(0.36, 0.36)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pd1")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_pd2")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_pd3")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_pd4")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_pd5")
+icon = ExtResource("3_btn")
+flat = true
+
+[node name="Label" type="Label" parent="NextDayBtn"]
+layout_mode = 0
+offset_left = 61.0
+offset_top = 33.0
+offset_right = 482.0
+offset_bottom = 151.0
+theme_override_fonts/font = ExtResource("2_nsrqg")
+theme_override_font_sizes/font_size = 86
+text = "Next Day"
+horizontal_alignment = 1
+
+[connection signal="pressed" from="NextDayBtn" to="." method="_on_next_day_btn_pressed"]

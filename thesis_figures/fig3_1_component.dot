@@ -1,0 +1,34 @@
+digraph component {
+  bgcolor="white"; rankdir=TB; nodesep=0.35; ranksep=0.55;
+  node [fontname="DejaVu Sans", fontsize=11, shape=box, style="rounded,filled", penwidth=1.5, margin="0.20,0.11"];
+  edge [fontname="DejaVu Sans", fontsize=9, color="#555555"];
+
+  Main [label="Main\n(coordinator — switch_to_scene)", fillcolor="#D8F3E3", color="#2E7D55"];
+
+  subgraph cluster_st {
+    label="Gameplay station scenes  (instanced children of Main)";
+    fontname="DejaVu Sans"; fontsize=10; fontcolor="#3D5A80";
+    style="rounded,dashed"; color="#9DB4D0";
+    Order  [label="OrderScene",    fillcolor="#E8F0FE", color="#3D5A80"];
+    Build  [label="BuildingScene", fillcolor="#E8F0FE", color="#3D5A80"];
+    Bake   [label="BakingScene",   fillcolor="#E8F0FE", color="#3D5A80"];
+    Serve  [label="ServingScene",  fillcolor="#E8F0FE", color="#3D5A80"];
+    Table  [label="TableScene",    fillcolor="#E8F0FE", color="#3D5A80"];
+  }
+
+  Global [label="Global   (autoload singleton)\nshared state  +  game rules", fillcolor="#F6C667", color="#B5731A", penwidth=2.2];
+  Save   [label="pizza_saves.json\n(user:// persistence)", shape=note, fillcolor="#ECECEF", color="#777777"];
+
+  Main -> Order [arrowhead=none]; Main -> Build [arrowhead=none];
+  Main -> Bake [arrowhead=none];  Main -> Serve [arrowhead=none];
+  Main -> Table [arrowhead=none];
+
+  edge [dir=both, color="#B5731A", penwidth=1.3];
+  Order -> Global; Build -> Global; Bake -> Global; Serve -> Global; Table -> Global;
+  Main  -> Global [style=dashed];
+
+  edge [dir=forward, color="#777777", penwidth=1.2];
+  Global -> Save [label="  save / load (JSON)"];
+
+  { rank=same; Order; Build; Bake; Serve; Table; }
+}

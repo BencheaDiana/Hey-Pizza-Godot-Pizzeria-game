@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://cdg7knkx1pqra"]
+
+[ext_resource type="Script" path="res://drink_glass.gd" id="1_dg"]
+
+[node name="DrinkGlass" type="Control"]
+custom_minimum_size = Vector2(157, 200)
+mouse_filter = 2
+script = ExtResource("1_dg")

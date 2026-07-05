@@ -1,0 +1,94 @@
+[gd_scene load_steps=6 format=3 uid="uid://m3vead0ipbbc"]
+
+[ext_resource type="Script" uid="uid://ogt8o3ytuv2o" path="res://sunday_scene.gd" id="0_sunscript"]
+[ext_resource type="Texture2D" uid="uid://cp2it1oelpsvo" path="res://assets/sunday_canvas.png" id="1_8lfec"]
+[ext_resource type="Texture2D" uid="uid://dg8268soai7a1" path="res://assets/sunday_top_layer.png" id="2_bny7h"]
+[ext_resource type="FontFile" uid="uid://byjpr4xf5275s" path="res://assets/07nikumaru.ttf" id="3_gioth"]
+[ext_resource type="Texture2D" uid="uid://c05kvk8ho33ph" path="res://assets/start_game_btn.png" id="4_2pgat"]
+
+[node name="SundayScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("0_sunscript")
+
+[node name="canvas" type="Sprite2D" parent="."]
+position = Vector2(615, 318.99997)
+scale = Vector2(1.2399951, 1.2399951)
+texture = ExtResource("1_8lfec")
+
+[node name="top_layer" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bny7h")
+
+[node name="Overlay" type="ColorRect" parent="."]
+modulate = Color(1, 1, 1, 0.57600003)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.6721999, 0.52193385, 0.44557852, 1)
+
+[node name="Start" type="Button" parent="."]
+layout_mode = 0
+offset_left = 384.0
+offset_top = 472.0
+offset_right = 951.0
+offset_bottom = 594.0
+scale = Vector2(0.7056043, 0.7056043)
+icon = ExtResource("4_2pgat")
+flat = true
+
+[node name="Start" type="Label" parent="Start"]
+layout_mode = 0
+offset_left = 170.06696
+offset_top = 1.5258789e-05
+offset_right = 465.067
+offset_bottom = 158.00002
+scale = Vector2(0.72, 0.72)
+theme_override_fonts/font = ExtResource("3_gioth")
+theme_override_font_sizes/font_size = 81
+text = "Start"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Title" type="Label" parent="."]
+layout_mode = 0
+offset_left = 239.99998
+offset_top = 72.0
+offset_right = 1076.0
+offset_bottom = 230.0
+scale = Vector2(0.72, 0.72)
+theme_override_colors/font_color = Color(0.87455684, 0.8389701, 0.827222, 1)
+theme_override_colors/font_shadow_color = Color(0.32086813, 0.29748532, 0.28707156, 1)
+theme_override_colors/font_outline_color = Color(0.368734, 0.3491902, 0.33715135, 1)
+theme_override_constants/line_spacing = 2
+theme_override_constants/shadow_offset_x = 6
+theme_override_constants/shadow_offset_y = 9
+theme_override_constants/outline_size = 32
+theme_override_constants/shadow_outline_size = 31
+theme_override_fonts/font = ExtResource("3_gioth")
+theme_override_font_sizes/font_size = 116
+text = "Saturday Run"
+horizontal_alignment = 1
+
+[node name="Stats" type="Label" parent="."]
+layout_mode = 0
+offset_left = 96.0
+offset_top = 224.0
+offset_right = 1056.0
+offset_bottom = 329.0
+theme_override_fonts/font = ExtResource("3_gioth")
+theme_override_font_sizes/font_size = 41
+text = "score: x meters ran: x coins: x"
+horizontal_alignment = 1

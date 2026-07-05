@@ -1,0 +1,10 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+*.translation
+
+# Exported build artifacts (regenerate via Project > Export)
+demo.exe
+demo.console.exe
+demo.pck
+demo.zip

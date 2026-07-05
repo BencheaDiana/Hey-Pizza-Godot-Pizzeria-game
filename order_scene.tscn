@@ -1,0 +1,246 @@
+[gd_scene load_steps=25 format=3 uid="uid://putov5ynu503"]
+
+[ext_resource type="Script" uid="uid://cexwybs8c3w3s" path="res://order_scene.gd" id="1_8ua17"]
+[ext_resource type="Texture2D" uid="uid://dxa6inlfl1fek" path="res://assets/order_bg.png" id="2_n3ahm"]
+[ext_resource type="Texture2D" uid="uid://biaqe3bjyrly8" path="res://assets/char1_talk2.png" id="3_4cnp7"]
+[ext_resource type="Texture2D" uid="uid://cnole8wvxgsw4" path="res://assets/take_order_btn.png" id="3_cgfrl"]
+[ext_resource type="FontFile" uid="uid://c2sagd22tfsxq" path="res://assets/Hey Comic.ttf" id="4_7kyb5"]
+[ext_resource type="Texture2D" uid="uid://cp72iobrwefoe" path="res://assets/char2_talk2.png" id="4_v0as7"]
+[ext_resource type="Texture2D" uid="uid://cyu6rox6gxvhl" path="res://assets/char3_talk2.png" id="5_cgfrl"]
+[ext_resource type="Texture2D" uid="uid://bx4k735vgahir" path="res://assets/ounterc.png" id="5_du5q0"]
+[ext_resource type="Texture2D" uid="uid://bxmwyn06ih5ey" path="res://assets/char1_inspect.png" id="6_7kyb5"]
+[ext_resource type="Texture2D" uid="uid://dysnfrtg2tcri" path="res://assets/char1_angry.png" id="7_3416v"]
+[ext_resource type="Texture2D" uid="uid://d4hlpdkmw5fu8" path="res://assets/char2_inspect.png" id="8_nooth"]
+[ext_resource type="Texture2D" uid="uid://cjspt8gu4ocxd" path="res://assets/char2_angry.png" id="9_5yp8h"]
+[ext_resource type="Texture2D" uid="uid://b5y6okd1j5x36" path="res://assets/char3_inspect.png" id="10_60go6"]
+[ext_resource type="Texture2D" uid="uid://biusb6uua8fub" path="res://assets/char3_angry.png" id="11_n32r6"]
+[ext_resource type="Texture2D" uid="uid://cxyrlxg5dyfw8" path="res://assets/char1_happy.png" id="12_jtci4"]
+[ext_resource type="Texture2D" uid="uid://h2d1li3xqlr6" path="res://assets/char2_happy.png" id="13_yr5a0"]
+[ext_resource type="Texture2D" uid="uid://cnyakki5ogb6l" path="res://assets/char3_happy.png" id="14_xx3fo"]
+[ext_resource type="Texture2D" uid="uid://ck0sqc7k4xi4x" path="res://assets/char1_talk1.png" id="15_3ib0y"]
+[ext_resource type="Texture2D" uid="uid://dawc6uigyy7s2" path="res://assets/char1_talk3.png" id="16_v7tfi"]
+[ext_resource type="Texture2D" uid="uid://deedeasjis52a" path="res://assets/char2_talk1.png" id="17_sow01"]
+[ext_resource type="Texture2D" uid="uid://cxukg6t54jqct" path="res://assets/char2_talk3.png" id="18_eyfiw"]
+[ext_resource type="Texture2D" uid="uid://ccp6qf6anjgjn" path="res://assets/char3_talk1.png" id="19_wwur1"]
+[ext_resource type="Texture2D" uid="uid://btnbnq2df35c7" path="res://assets/char3_talk3.png" id="20_g8q0i"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_68noj"]
+animations = [{
+"frames": [{
+"duration": 20.0,
+"texture": ExtResource("6_7kyb5")
+}, {
+"duration": 4.0,
+"texture": ExtResource("7_3416v")
+}],
+"loop": false,
+"name": &"angry1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 20.0,
+"texture": ExtResource("8_nooth")
+}, {
+"duration": 4.0,
+"texture": ExtResource("9_5yp8h")
+}],
+"loop": false,
+"name": &"angry2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 20.0,
+"texture": ExtResource("10_60go6")
+}, {
+"duration": 4.0,
+"texture": ExtResource("11_n32r6")
+}],
+"loop": false,
+"name": &"angry3",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 20.0,
+"texture": ExtResource("6_7kyb5")
+}, {
+"duration": 4.0,
+"texture": ExtResource("12_jtci4")
+}],
+"loop": false,
+"name": &"happy1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 20.0,
+"texture": ExtResource("8_nooth")
+}, {
+"duration": 4.0,
+"texture": ExtResource("13_yr5a0")
+}],
+"loop": false,
+"name": &"happy2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 20.0,
+"texture": ExtResource("10_60go6")
+}, {
+"duration": 4.0,
+"texture": ExtResource("14_xx3fo")
+}],
+"loop": false,
+"name": &"happy3",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 20.0,
+"texture": ExtResource("6_7kyb5")
+}, {
+"duration": 4.0,
+"texture": ExtResource("3_4cnp7")
+}],
+"loop": false,
+"name": &"neutral1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 20.0,
+"texture": ExtResource("8_nooth")
+}, {
+"duration": 4.0,
+"texture": ExtResource("4_v0as7")
+}],
+"loop": false,
+"name": &"neutral2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 20.0,
+"texture": ExtResource("10_60go6")
+}, {
+"duration": 4.0,
+"texture": ExtResource("5_cgfrl")
+}],
+"loop": false,
+"name": &"neutral3",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 2.0,
+"texture": ExtResource("15_3ib0y")
+}, {
+"duration": 2.0,
+"texture": ExtResource("3_4cnp7")
+}, {
+"duration": 2.0,
+"texture": ExtResource("16_v7tfi")
+}],
+"loop": true,
+"name": &"talk1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 2.0,
+"texture": ExtResource("17_sow01")
+}, {
+"duration": 2.0,
+"texture": ExtResource("4_v0as7")
+}, {
+"duration": 2.0,
+"texture": ExtResource("18_eyfiw")
+}],
+"loop": true,
+"name": &"talk2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 2.0,
+"texture": ExtResource("19_wwur1")
+}, {
+"duration": 2.0,
+"texture": ExtResource("5_cgfrl")
+}, {
+"duration": 2.0,
+"texture": ExtResource("20_g8q0i")
+}],
+"loop": true,
+"name": &"talk3",
+"speed": 5.0
+}]
+
+[node name="OrderScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_8ua17")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_n3ahm")
+expand_mode = 5
+
+[node name="TakeOrderBtn" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -7.0
+offset_top = 49.0
+offset_right = 188.0
+offset_bottom = 129.0
+grow_horizontal = 2
+icon = ExtResource("3_cgfrl")
+flat = true
+
+[node name="Label" type="Label" parent="TakeOrderBtn"]
+layout_mode = 0
+offset_left = -16.0
+offset_top = 21.999998
+offset_right = 287.0
+offset_bottom = 139.99998
+theme_override_colors/font_color = Color(0.4455859, 0.33365476, 0.3405878, 1)
+theme_override_fonts/font = ExtResource("4_7kyb5")
+theme_override_font_sizes/font_size = 36
+text = "take order"
+horizontal_alignment = 1
+
+[node name="Char1" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(669, 372)
+texture = ExtResource("3_4cnp7")
+
+[node name="Char2" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(674, 371)
+texture = ExtResource("4_v0as7")
+
+[node name="Char3" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(683, 367)
+texture = ExtResource("5_cgfrl")
+
+[node name="Animations" type="AnimatedSprite2D" parent="."]
+position = Vector2(669, 372)
+sprite_frames = SubResource("SpriteFrames_68noj")
+animation = &"angry1"
+
+[node name="Desk" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("5_du5q0")
+expand_mode = 3
+
+[connection signal="pressed" from="TakeOrderBtn" to="." method="_on_take_order_btn_pressed"]

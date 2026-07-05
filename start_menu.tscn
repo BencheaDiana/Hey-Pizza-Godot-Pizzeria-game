@@ -1,0 +1,119 @@
+[gd_scene load_steps=11 format=3 uid="uid://spkntyalhjal"]
+
+[ext_resource type="Script" uid="uid://b6k6b8fveq76g" path="res://start_menu.gd" id="1_jwbto"]
+[ext_resource type="FontFile" uid="uid://c2sagd22tfsxq" path="res://assets/Hey Comic.ttf" id="2_v2mkm"]
+[ext_resource type="Texture2D" uid="uid://c05kvk8ho33ph" path="res://assets/start_game_btn.png" id="3_ctwoq"]
+[ext_resource type="Texture2D" uid="uid://ccyi4ih0es2gp" path="res://assets/welcome_bg.png" id="4_ppfnh"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7boi2"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_pgi0o"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_73a2t"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_v2mkm"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ctwoq"]
+
+[sub_resource type="Theme" id="Theme_ndybt"]
+
+[node name="StartMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_jwbto")
+
+[node name="SettingsBtn" type="Button" parent="."]
+visible = false
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 3307.5933
+offset_top = -212.49997
+offset_right = 3377.5933
+offset_bottom = 1235.5
+text = "Settings
+"
+
+[node name="LoadBtn" type="Button" parent="."]
+top_level = true
+layout_mode = 0
+offset_left = -72.0
+offset_top = 200.0
+offset_right = 2538.0
+offset_bottom = 1648.0
+scale = Vector2(0.4964574, 0.42814186)
+theme_override_colors/font_color = Color(0.30707994, 0.43747348, 0.22254413, 1)
+theme_override_colors/font_hover_color = Color(0.30707994, 0.43747348, 0.22254413, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.30707994, 0.43747348, 0.22254413, 1)
+theme_override_fonts/font = ExtResource("2_v2mkm")
+theme_override_font_sizes/font_size = 46
+theme_override_styles/normal = SubResource("StyleBoxEmpty_7boi2")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_pgi0o")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_73a2t")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_v2mkm")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_ctwoq")
+text = "Play progress mode"
+icon = ExtResource("3_ctwoq")
+text_overrun_behavior = 2
+autowrap_trim_flags = 192
+icon_alignment = 1
+
+[node name="ColorRect" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.9175517, 0.8446331, 0.8980943, 1)
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_ppfnh")
+expand_mode = 3
+
+[node name="TitleLable" type="Label" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -240.0
+offset_top = 192.0
+offset_right = 243.0
+offset_bottom = 329.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 120
+text = "Hey Pizza!"
+
+[node name="BoxContainer" type="BoxContainer" parent="."]
+visible = false
+light_mask = 0
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -1589.0
+offset_top = -536.5
+offset_right = 1111.0
+offset_bottom = 911.5
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(3.2856224, 2.625133)
+theme = SubResource("Theme_ndybt")
+theme_override_constants/separation = 20
+alignment = 1
+
+[connection signal="pressed" from="SettingsBtn" to="." method="_on_options_btn_pressed"]
+[connection signal="pressed" from="LoadBtn" to="." method="_on_load_btn_pressed"]

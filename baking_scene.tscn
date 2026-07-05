@@ -1,0 +1,278 @@
+[gd_scene load_steps=10 format=3 uid="uid://igvt3eo3hau5"]
+
+[ext_resource type="Script" uid="uid://r4f8xi4h2hxf" path="res://baking_scene.gd" id="1_dq0h2"]
+[ext_resource type="Texture2D" uid="uid://d3pm0bblmjneo" path="res://plate2.png" id="2_dq0h2"]
+[ext_resource type="Texture2D" uid="uid://bptay6xuip1fi" path="res://assets/bake_bg_wallpaper.png" id="9_wp"]
+[ext_resource type="Texture2D" uid="uid://rff78p2udfi4" path="res://assets/oven_fire.png" id="10_fire"]
+[ext_resource type="Texture2D" uid="uid://dwrnfef0fk7vs" path="res://assets/bake_bg_front.png" id="11_front"]
+[ext_resource type="Texture2D" uid="uid://dolj7nhkpjxex" path="res://assets/oven_booster.png" id="12_boost"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_lm6jw"]
+radius = 72.443085
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_l737t"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_obn2o"]
+radius = 8.262127
+
+[node name="BakingScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_dq0h2")
+
+[node name="bg" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(1, 0.89, 0.88, 1)
+
+[node name="BakeWallpaper" type="TextureRect" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("9_wp")
+expand_mode = 1
+
+[node name="OvenFire" type="TextureRect" parent="."]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+pivot_offset = Vector2(512, 339)
+mouse_filter = 2
+texture = ExtResource("10_fire")
+expand_mode = 1
+
+[node name="BakeFront" type="TextureRect" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("11_front")
+expand_mode = 1
+
+[node name="LeftPlatform" type="Control" parent="."]
+anchors_preset = 0
+offset_left = 128.0
+offset_top = 528.0
+offset_right = 128.0
+offset_bottom = 528.0
+scale = Vector2(0.8, 0.8)
+
+[node name="SpawnPoint" type="Marker2D" parent="LeftPlatform"]
+position = Vector2(-69.99999, -89.99999)
+
+[node name="Plate2" type="Sprite2D" parent="LeftPlatform"]
+visible = false
+position = Vector2(-69.99999, -90)
+scale = Vector2(0.37499997, 0.37499997)
+texture = ExtResource("2_dq0h2")
+
+[node name="PlateZone" type="Area2D" parent="LeftPlatform"]
+position = Vector2(-70, -89.99999)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LeftPlatform/PlateZone"]
+rotation = 1.5707964
+shape = SubResource("CircleShape2D_lm6jw")
+
+[node name="Table2" type="Control" parent="."]
+anchors_preset = 0
+offset_left = 1024.0
+offset_top = 520.0
+offset_right = 1024.0
+offset_bottom = 520.0
+scale = Vector2(0.8, 0.8)
+
+[node name="Plate2" type="Sprite2D" parent="Table2"]
+visible = false
+position = Vector2(40.000008, -90)
+scale = Vector2(0.37499997, 0.37499997)
+texture = ExtResource("2_dq0h2")
+
+[node name="FinishedZone" type="Area2D" parent="Table2"]
+position = Vector2(-59.999996, -89.99999)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Table2/FinishedZone"]
+rotation = 1.5707964
+scale = Vector2(8.950001, 8.950001)
+shape = SubResource("CircleShape2D_l737t")
+
+[node name="Node2D" type="Node2D" parent="."]
+
+[node name="Oven1" type="Node2D" parent="Node2D"]
+position = Vector2(-48, 120)
+
+[node name="booster" type="Area2D" parent="Node2D/Oven1"]
+position = Vector2(315.00003, 45)
+scale = Vector2(0.35350886, 0.34340146)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Oven1/booster"]
+rotation = 1.5707964
+shape = SubResource("CircleShape2D_lm6jw")
+
+[node name="Sprite2D" type="Sprite2D" parent="Node2D/Oven1/booster"]
+visible = false
+texture = ExtResource("12_boost")
+
+[node name="OvenZone" type="Area2D" parent="Node2D/Oven1"]
+position = Vector2(448, 120)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Oven1/OvenZone"]
+rotation = 1.5707964
+shape = SubResource("CircleShape2D_lm6jw")
+
+[node name="TimerBar" type="ProgressBar" parent="Node2D/Oven1"]
+offset_left = 304.0
+offset_top = 82.0
+offset_right = 329.0
+offset_bottom = 144.0
+show_percentage = false
+
+[node name="Binzone1" type="Area2D" parent="Node2D/Oven1"]
+position = Vector2(512, 63.99997)
+scale = Vector2(-0.23994455, -0.15996225)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Oven1/Binzone1"]
+position = Vector2(0, 7.6293945e-05)
+scale = Vector2(12.214315, 17.999998)
+shape = SubResource("CircleShape2D_obn2o")
+
+[node name="Oven2" type="Node2D" parent="Node2D"]
+position = Vector2(184, 120)
+
+[node name="booster" type="Area2D" parent="Node2D/Oven2"]
+position = Vector2(575, 45)
+scale = Vector2(0.35350886, 0.34340146)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Oven2/booster"]
+rotation = 1.5707964
+shape = SubResource("CircleShape2D_lm6jw")
+
+[node name="Sprite2D" type="Sprite2D" parent="Node2D/Oven2/booster"]
+visible = false
+texture = ExtResource("12_boost")
+
+[node name="OvenZone" type="Area2D" parent="Node2D/Oven2"]
+position = Vector2(448, 120)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Oven2/OvenZone"]
+rotation = 1.5707964
+shape = SubResource("CircleShape2D_lm6jw")
+
+[node name="TimerBar" type="ProgressBar" parent="Node2D/Oven2"]
+offset_left = 562.0
+offset_top = 82.0
+offset_right = 587.0
+offset_bottom = 144.0
+show_percentage = false
+
+[node name="Binzone2" type="Area2D" parent="Node2D/Oven2"]
+position = Vector2(512, 63.99997)
+scale = Vector2(-0.23994455, -0.15996225)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Oven2/Binzone2"]
+position = Vector2(0, 7.6293945e-05)
+scale = Vector2(12.214315, 17.999998)
+shape = SubResource("CircleShape2D_obn2o")
+
+[node name="Oven3" type="Node2D" parent="Node2D"]
+position = Vector2(-48, 328)
+
+[node name="booster" type="Area2D" parent="Node2D/Oven3"]
+position = Vector2(315.00003, 45)
+scale = Vector2(0.35350886, 0.34340146)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Oven3/booster"]
+rotation = 1.5707964
+shape = SubResource("CircleShape2D_lm6jw")
+
+[node name="Sprite2D" type="Sprite2D" parent="Node2D/Oven3/booster"]
+visible = false
+texture = ExtResource("12_boost")
+
+[node name="OvenZone" type="Area2D" parent="Node2D/Oven3"]
+position = Vector2(448, 120)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Oven3/OvenZone"]
+rotation = 1.5707964
+shape = SubResource("CircleShape2D_lm6jw")
+
+[node name="TimerBar" type="ProgressBar" parent="Node2D/Oven3"]
+offset_left = 304.0
+offset_top = 82.0
+offset_right = 329.0
+offset_bottom = 144.0
+show_percentage = false
+
+[node name="Binzone3" type="Area2D" parent="Node2D/Oven3"]
+position = Vector2(512, 63.99997)
+scale = Vector2(-0.23994455, -0.15996225)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Oven3/Binzone3"]
+position = Vector2(0, 7.6293945e-05)
+scale = Vector2(12.214315, 17.999998)
+shape = SubResource("CircleShape2D_obn2o")
+
+[node name="Oven4" type="Node2D" parent="Node2D"]
+position = Vector2(184, 328)
+
+[node name="booster" type="Area2D" parent="Node2D/Oven4"]
+position = Vector2(575.00006, 45)
+scale = Vector2(0.35350886, 0.34340146)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Oven4/booster"]
+rotation = 1.5707964
+shape = SubResource("CircleShape2D_lm6jw")
+
+[node name="Sprite2D" type="Sprite2D" parent="Node2D/Oven4/booster"]
+visible = false
+texture = ExtResource("12_boost")
+
+[node name="OvenZone" type="Area2D" parent="Node2D/Oven4"]
+position = Vector2(448, 120)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Oven4/OvenZone"]
+rotation = 1.5707964
+shape = SubResource("CircleShape2D_lm6jw")
+
+[node name="TimerBar" type="ProgressBar" parent="Node2D/Oven4"]
+offset_left = 562.0
+offset_top = 82.0
+offset_right = 587.0
+offset_bottom = 144.0
+show_percentage = false
+
+[node name="Binzone4" type="Area2D" parent="Node2D/Oven4"]
+position = Vector2(512, 63.99997)
+scale = Vector2(-0.23994455, -0.15996225)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Oven4/Binzone4"]
+position = Vector2(0, 7.6293945e-05)
+scale = Vector2(12.214315, 17.999998)
+shape = SubResource("CircleShape2D_obn2o")
+
+[node name="Bin" type="Sprite2D" parent="."]
+position = Vector2(176, 376)
+scale = Vector2(0.4, 0.4)
+
+[node name="Binzone" type="Area2D" parent="Bin"]
+position = Vector2(-80, 60)
+scale = Vector2(0.600003, 0.40000004)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Bin/Binzone"]
+position = Vector2(0, 7.6293945e-05)
+scale = Vector2(12.214315, 17.999998)
+shape = SubResource("CircleShape2D_obn2o")

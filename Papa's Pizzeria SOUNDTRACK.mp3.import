@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dbptejv4s2u8b"
+path="res://.godot/imported/Papa's Pizzeria SOUNDTRACK.mp3-73c50c34f8d9e9ebbef2b1c3cb8a3209.mp3str"
+
+[deps]
+
+source_file="res://Papa's Pizzeria SOUNDTRACK.mp3"
+dest_files=["res://.godot/imported/Papa's Pizzeria SOUNDTRACK.mp3-73c50c34f8d9e9ebbef2b1c3cb8a3209.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

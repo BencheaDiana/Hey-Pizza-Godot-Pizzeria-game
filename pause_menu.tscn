@@ -1,0 +1,503 @@
+[gd_scene load_steps=7 format=3 uid="uid://b5urpd1p05a0a"]
+
+[ext_resource type="Script" uid="uid://d2fn8uct77fep" path="res://pause_menu.gd" id="1_hdmo1"]
+[ext_resource type="Texture2D" uid="uid://dd4ybm54rqkpd" path="res://assets/pause_bg.png" id="2_mxa3g"]
+[ext_resource type="Texture2D" uid="uid://dquyidocxs8el" path="res://assets/enter_name_btn.png" id="3_e8sti"]
+[ext_resource type="FontFile" uid="uid://c2sagd22tfsxq" path="res://assets/Hey Comic.ttf" id="4_q2yj1"]
+[ext_resource type="FontFile" uid="uid://byjpr4xf5275s" path="res://assets/07nikumaru.ttf" id="5_a32ks"]
+[ext_resource type="Texture2D" uid="uid://5tmfrp3hyjpf" path="res://assets/cross_calendar.png" id="7_lv42l"]
+
+[node name="PauseMenu" type="Control"]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_hdmo1")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.6392157, 0.5921569, 0.6431373, 1)
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -168.0
+offset_top = 144.0
+offset_right = -56.0
+offset_bottom = 193.0
+grow_horizontal = 2
+scale = Vector2(3, 3)
+text = "GAME PAUSED
+"
+horizontal_alignment = 3
+vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_mxa3g")
+expand_mode = 5
+
+[node name="ResumeBtn" type="Button" parent="."]
+layout_mode = 0
+offset_left = 30.0
+offset_top = 16.0
+offset_right = 635.0
+offset_bottom = 171.0
+scale = Vector2(0.46, 0.52)
+text = "
+"
+icon = ExtResource("3_e8sti")
+flat = true
+
+[node name="Label" type="Label" parent="ResumeBtn"]
+layout_mode = 0
+offset_left = 134.0
+offset_top = 21.153845
+offset_right = 437.0
+offset_bottom = 139.15384
+theme_override_fonts/font = ExtResource("4_q2yj1")
+theme_override_font_sizes/font_size = 86
+text = "resume"
+horizontal_alignment = 1
+
+[node name="SettingsBtn" type="Button" parent="."]
+layout_mode = 0
+offset_left = 314.0
+offset_top = 16.0
+offset_right = 919.0
+offset_bottom = 171.0
+scale = Vector2(0.46, 0.52)
+text = "
+"
+icon = ExtResource("3_e8sti")
+flat = true
+
+[node name="Label" type="Label" parent="SettingsBtn"]
+layout_mode = 0
+offset_left = 106.521706
+offset_top = 21.153845
+offset_right = 433.5217
+offset_bottom = 139.15384
+theme_override_fonts/font = ExtResource("4_q2yj1")
+theme_override_font_sizes/font_size = 86
+text = "settings"
+horizontal_alignment = 1
+
+[node name="AchievementsBtn" type="Button" parent="."]
+layout_mode = 0
+offset_left = 603.0
+offset_top = 16.0
+offset_right = 1208.0
+offset_bottom = 171.0
+scale = Vector2(0.46, 0.52)
+text = "
+"
+icon = ExtResource("3_e8sti")
+flat = true
+
+[node name="Label" type="Label" parent="AchievementsBtn"]
+layout_mode = 0
+offset_left = -6.5217695
+offset_top = 30.76923
+offset_right = 553.4782
+offset_bottom = 255.76923
+theme_override_fonts/font = ExtResource("4_q2yj1")
+theme_override_font_sizes/font_size = 71
+text = "achievements
+"
+horizontal_alignment = 1
+
+[node name="QuitBtn" type="Button" parent="."]
+layout_mode = 0
+offset_left = 882.0
+offset_top = 16.0
+offset_right = 1487.0
+offset_bottom = 171.0
+scale = Vector2(0.46, 0.52)
+text = "
+"
+icon = ExtResource("3_e8sti")
+flat = true
+
+[node name="Label" type="Label" parent="QuitBtn"]
+layout_mode = 0
+offset_left = 123.91301
+offset_top = 21.153845
+offset_right = 390.91302
+offset_bottom = 246.15384
+theme_override_fonts/font = ExtResource("4_q2yj1")
+theme_override_font_sizes/font_size = 86
+text = "quit
+"
+horizontal_alignment = 1
+
+[node name="RANK" type="Label" parent="."]
+layout_mode = 0
+offset_left = 288.0
+offset_top = 184.0
+offset_right = 573.0
+offset_bottom = 286.0
+theme_override_colors/font_color = Color(0.6431373, 0.87058824, 0.6431373, 1)
+theme_override_colors/font_shadow_color = Color(0.3254902, 0.52156866, 0.3882353, 1)
+theme_override_colors/font_outline_color = Color(0.37254903, 0.5568628, 0.43137255, 1)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 18
+theme_override_constants/shadow_outline_size = 16
+theme_override_fonts/font = ExtResource("5_a32ks")
+theme_override_font_sizes/font_size = 101
+text = "RANK"
+horizontal_alignment = 1
+
+[node name="rank_stars" type="Sprite2D" parent="RANK"]
+visible = false
+position = Vector2(65.37674, 25.60588)
+scale = Vector2(0.19220759, 0.19220759)
+
+[node name="value" type="Label" parent="RANK"]
+layout_mode = 0
+offset_left = 61.000004
+offset_top = 78.999985
+offset_right = 191.0
+offset_bottom = 203.99998
+scale = Vector2(1.2204199, 1.2204199)
+theme_override_colors/font_color = Color(0.6431373, 0.87058824, 0.6431373, 1)
+theme_override_colors/font_shadow_color = Color(0.3254902, 0.52156866, 0.3882353, 1)
+theme_override_colors/font_outline_color = Color(0.37254903, 0.5568628, 0.43137255, 1)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 18
+theme_override_constants/shadow_outline_size = 16
+theme_override_fonts/font = ExtResource("5_a32ks")
+theme_override_font_sizes/font_size = 124
+text = "X"
+horizontal_alignment = 1
+
+[node name="stats" type="Control" parent="."]
+anchors_preset = 0
+offset_left = -38.0
+offset_right = 2.0
+offset_bottom = 40.0
+
+[node name="todays_points" type="Label" parent="stats"]
+layout_mode = 0
+offset_left = 662.0
+offset_top = 222.0
+offset_right = 857.0
+offset_bottom = 251.0
+scale = Vector2(0.9679946, 0.9679946)
+theme_override_colors/font_color = Color(0.21176471, 0.28235295, 0.28235295, 1)
+theme_override_fonts/font = ExtResource("5_a32ks")
+theme_override_font_sizes/font_size = 21
+text = "TODAY'S POINTS:"
+horizontal_alignment = 1
+
+[node name="value" type="Label" parent="stats/todays_points"]
+layout_mode = 0
+offset_left = 164.25716
+offset_top = -4.5180807
+offset_right = 294.25714
+offset_bottom = 24.481922
+scale = Vector2(1.2204199, 1.2204199)
+theme_override_colors/font_color = Color(0.6242306, 0.31162512, 0.44619983, 1)
+theme_override_fonts/font = ExtResource("5_a32ks")
+theme_override_font_sizes/font_size = 21
+text = "value"
+horizontal_alignment = 1
+
+[node name="total_points" type="Label" parent="stats"]
+layout_mode = 0
+offset_left = 662.0
+offset_top = 249.99998
+offset_right = 834.0
+offset_bottom = 279.0
+scale = Vector2(0.9679946, 0.9679946)
+theme_override_colors/font_color = Color(0.21176471, 0.28235295, 0.28235295, 1)
+theme_override_fonts/font = ExtResource("5_a32ks")
+theme_override_font_sizes/font_size = 21
+text = "TOTAL POINTS:"
+horizontal_alignment = 1
+
+[node name="value" type="Label" parent="stats/total_points"]
+layout_mode = 0
+offset_left = 141.52975
+offset_top = -4.5180807
+offset_right = 271.52975
+offset_bottom = 24.481922
+scale = Vector2(1.2204199, 1.2204199)
+theme_override_colors/font_color = Color(0.6242306, 0.31162512, 0.44619983, 1)
+theme_override_fonts/font = ExtResource("5_a32ks")
+theme_override_font_sizes/font_size = 21
+text = "value"
+horizontal_alignment = 1
+
+[node name="level_up" type="Label" parent="stats"]
+layout_mode = 0
+offset_left = 651.0
+offset_top = 278.0
+offset_right = 846.0
+offset_bottom = 307.0
+scale = Vector2(0.8079958, 0.8079958)
+theme_override_colors/font_color = Color(0.21176471, 0.28235295, 0.28235295, 1)
+theme_override_fonts/font = ExtResource("5_a32ks")
+theme_override_font_sizes/font_size = 21
+text = "until level up:"
+horizontal_alignment = 1
+
+[node name="value" type="Label" parent="stats/level_up"]
+layout_mode = 0
+offset_left = 146.04039
+offset_top = -3.7129111
+offset_right = 276.04034
+offset_bottom = 25.287092
+scale = Vector2(1.2204199, 1.2204199)
+theme_override_colors/font_color = Color(0.6242306, 0.31162512, 0.44619983, 1)
+theme_override_fonts/font = ExtResource("5_a32ks")
+theme_override_font_sizes/font_size = 21
+text = "value"
+horizontal_alignment = 1
+
+[node name="todays_tips" type="Label" parent="stats"]
+layout_mode = 0
+offset_left = 648.0
+offset_top = 338.0
+offset_right = 843.0
+offset_bottom = 367.0
+scale = Vector2(0.9679946, 0.9679946)
+theme_override_colors/font_color = Color(0.21176471, 0.28235295, 0.28235295, 1)
+theme_override_fonts/font = ExtResource("5_a32ks")
+theme_override_font_sizes/font_size = 21
+text = "TODAY'S TIPS:"
+horizontal_alignment = 1
+
+[node name="value" type="Label" parent="stats/todays_tips"]
+layout_mode = 0
+offset_left = 145.66202
+offset_top = -4.5180807
+offset_right = 275.662
+offset_bottom = 24.481922
+scale = Vector2(1.2204199, 1.2204199)
+theme_override_colors/font_color = Color(0.16470589, 0.50980395, 0.22352941, 1)
+theme_override_fonts/font = ExtResource("5_a32ks")
+theme_override_font_sizes/font_size = 21
+text = "value"
+horizontal_alignment = 1
+
+[node name="total_cash" type="Label" parent="stats"]
+layout_mode = 0
+offset_left = 641.0
+offset_top = 366.0
+offset_right = 836.0
+offset_bottom = 395.0
+scale = Vector2(0.9679946, 0.9679946)
+theme_override_colors/font_color = Color(0.21176471, 0.28235295, 0.28235295, 1)
+theme_override_fonts/font = ExtResource("5_a32ks")
+theme_override_font_sizes/font_size = 21
+text = "TOTAL CASH:"
+horizontal_alignment = 1
+
+[node name="value" type="Label" parent="stats/total_cash"]
+layout_mode = 0
+offset_left = 139.46364
+offset_top = -4.5180807
+offset_right = 269.46362
+offset_bottom = 24.481922
+scale = Vector2(1.2204199, 1.2204199)
+theme_override_colors/font_color = Color(0.16470589, 0.50980395, 0.22352941, 1)
+theme_override_fonts/font = ExtResource("5_a32ks")
+theme_override_font_sizes/font_size = 21
+text = "value"
+horizontal_alignment = 1
+
+[node name="calendar" type="Control" parent="."]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="mon" type="Label" parent="calendar"]
+layout_mode = 0
+offset_left = 237.0
+offset_top = 501.0
+offset_right = 302.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.4875015, 0.7177743, 0.8137968, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("5_a32ks")
+theme_override_font_sizes/font_size = 31
+text = "mon"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar/mon"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("7_lv42l")
+
+[node name="tue" type="Label" parent="calendar"]
+layout_mode = 0
+offset_left = 342.0
+offset_top = 501.0
+offset_right = 407.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.4875015, 0.7177743, 0.8137968, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("5_a32ks")
+theme_override_font_sizes/font_size = 31
+text = "tue"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar/tue"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("7_lv42l")
+
+[node name="wed" type="Label" parent="calendar"]
+layout_mode = 0
+offset_left = 447.0
+offset_top = 501.0
+offset_right = 512.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.4875015, 0.7177743, 0.8137968, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("5_a32ks")
+theme_override_font_sizes/font_size = 31
+text = "wed"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar/wed"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("7_lv42l")
+
+[node name="thu" type="Label" parent="calendar"]
+layout_mode = 0
+offset_left = 556.0
+offset_top = 501.0
+offset_right = 621.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.4875015, 0.7177743, 0.8137968, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("5_a32ks")
+theme_override_font_sizes/font_size = 31
+text = "thu"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar/thu"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("7_lv42l")
+
+[node name="fri" type="Label" parent="calendar"]
+layout_mode = 0
+offset_left = 662.0
+offset_top = 501.0
+offset_right = 727.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(0.7245079, 0.9424689, 0.73679966, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.13800165, 0.2727432, 0.1722182, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("5_a32ks")
+theme_override_font_sizes/font_size = 31
+text = "fri"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar/fri"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("7_lv42l")
+
+[node name="sat" type="Label" parent="calendar"]
+layout_mode = 0
+offset_left = 767.0
+offset_top = 501.0
+offset_right = 832.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(1, 0.8165956, 0.8280293, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.6111212, 0, 0.2032282, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("5_a32ks")
+theme_override_font_sizes/font_size = 31
+text = "sat"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar/sat"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("7_lv42l")
+
+[node name="sun" type="Label" parent="calendar"]
+layout_mode = 0
+offset_left = 874.0
+offset_top = 501.0
+offset_right = 939.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(1, 0.8165956, 0.8280293, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.6111212, 0, 0.2032282, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("5_a32ks")
+theme_override_font_sizes/font_size = 31
+text = "sun"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar/sun"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("7_lv42l")
+
+[connection signal="pressed" from="ResumeBtn" to="." method="_on_resume_btn_pressed"]
+[connection signal="pressed" from="SettingsBtn" to="." method="_on_settings_btn_pressed"]
+[connection signal="pressed" from="AchievementsBtn" to="." method="_on_achievements_btn_pressed"]
+[connection signal="pressed" from="QuitBtn" to="." method="_on_quit_btn_pressed"]

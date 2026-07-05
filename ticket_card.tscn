@@ -1,0 +1,158 @@
+[gd_scene load_steps=2 format=3 uid="uid://chdffk3qcv0l7"]
+
+[ext_resource type="Script" uid="uid://cx1ed6ipq3kj8" path="res://ticket_card.gd" id="1_tc"]
+
+[node name="TicketCard" type="Control"]
+custom_minimum_size = Vector2(135, 229)
+layout_mode = 3
+anchors_preset = 0
+mouse_filter = 1
+script = ExtResource("1_tc")
+
+[node name="CardBg" type="TextureRect" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+
+[node name="NumberIcon" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 5.0
+offset_right = 44.0
+offset_bottom = 33.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="DrinkIcon" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 14.0
+offset_top = 39.0
+offset_right = 62.0
+offset_bottom = 75.0
+scale = Vector2(0.9200009, 0.76)
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SizeIcon" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 84.0
+offset_top = 39.0
+offset_right = 126.0
+offset_bottom = 77.0
+scale = Vector2(0.87768936, 0.7303114)
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ToppingIcon1" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 17.0
+offset_top = 74.0
+offset_right = 61.0
+offset_bottom = 110.0
+scale = Vector2(0.59999967, 0.6399988)
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ToppingIcon2" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 17.0
+offset_top = 108.0
+offset_right = 61.0
+offset_bottom = 144.0
+scale = Vector2(0.59999967, 0.6399988)
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ToppingIcon3" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 17.0
+offset_top = 141.0
+offset_right = 61.0
+offset_bottom = 177.0
+scale = Vector2(0.59999967, 0.6399988)
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="AmountIcon1" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 89.0
+offset_top = 75.0
+offset_right = 137.0
+offset_bottom = 111.0
+scale = Vector2(0.52, 0.5999975)
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="AmountIcon2" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 89.0
+offset_top = 109.0
+offset_right = 137.0
+offset_bottom = 145.0
+scale = Vector2(0.52, 0.5999975)
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="AmountIcon3" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 89.0
+offset_top = 142.0
+offset_right = 137.0
+offset_bottom = 178.0
+scale = Vector2(0.52, 0.5999975)
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="DoughIcon" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 14.0
+offset_top = 172.0
+offset_right = 52.0
+offset_bottom = 210.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SauceIcon" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 172.0
+offset_right = 86.0
+offset_bottom = 210.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CheeseIcon" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 84.0
+offset_top = 172.0
+offset_right = 122.0
+offset_bottom = 210.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ServeBtn" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+flat = true
+
+[connection signal="pressed" from="ServeBtn" to="." method="_on_serve_btn_pressed"]

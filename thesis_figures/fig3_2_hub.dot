@@ -1,0 +1,20 @@
+digraph hub {
+  layout=neato; bgcolor="white"; splines=true;
+  node [fontname="DejaVu Sans", fontsize=12, shape=box, style="rounded,filled", penwidth=1.5, margin="0.20,0.12"];
+  edge [color="#B5731A", penwidth=1.5, dir=both, arrowsize=0.85];
+
+  Global [label="Global\nautoload singleton\n(state + rules)", fillcolor="#F6C667", color="#B5731A", penwidth=2.4, pos="0,0!"];
+  Build  [label="BuildingScene", fillcolor="#E8F0FE", color="#3D5A80", pos="0,3.0!"];
+  Order  [label="OrderScene",    fillcolor="#E8F0FE", color="#3D5A80", pos="3.4,1.6!"];
+  Shop   [label="ShopScene",     fillcolor="#E8F0FE", color="#3D5A80", pos="3.4,-1.6!"];
+  Table  [label="TableScene",    fillcolor="#E8F0FE", color="#3D5A80", pos="0,-3.0!"];
+  Serve  [label="ServingScene",  fillcolor="#E8F0FE", color="#3D5A80", pos="-3.4,-1.6!"];
+  Bake   [label="BakingScene",   fillcolor="#E8F0FE", color="#3D5A80", pos="-3.4,1.6!"];
+
+  Global -> Build;
+  Global -> Order;
+  Global -> Shop;
+  Global -> Table;
+  Global -> Serve;
+  Global -> Bake;
+}

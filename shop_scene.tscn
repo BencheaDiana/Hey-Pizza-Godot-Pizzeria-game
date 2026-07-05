@@ -1,0 +1,416 @@
+[gd_scene load_steps=10 format=3 uid="uid://cxarxibv2s5g0"]
+
+[ext_resource type="Script" uid="uid://ctppoh3fflc1p" path="res://shop_scene.gd" id="1_42hh6"]
+[ext_resource type="Texture2D" uid="uid://dyhpa40kmb2sq" path="res://assets/shop_bg.png" id="2_fkwdu"]
+[ext_resource type="FontFile" uid="uid://byjpr4xf5275s" path="res://assets/07nikumaru.ttf" id="3_7iqsd"]
+[ext_resource type="FontFile" uid="uid://c2sagd22tfsxq" path="res://assets/Hey Comic.ttf" id="4_3icxh"]
+[ext_resource type="Texture2D" uid="uid://b4dlwdg4ocn4h" path="res://assets/bell_buy.png" id="5_a6bpy"]
+[ext_resource type="Texture2D" uid="uid://mbk7ew4mfadn" path="res://assets/oven_alarm_buy.png" id="6_wsk4o"]
+[ext_resource type="Texture2D" uid="uid://uauu21pkt25s" path="res://assets/oven_booster_buy.png" id="7_smcpb"]
+[ext_resource type="Texture2D" uid="uid://d2ac8ae1xh67q" path="res://assets/perf_drink_buy.png" id="8_qo6fm"]
+[ext_resource type="Texture2D" uid="uid://dquyidocxs8el" path="res://assets/enter_name_btn.png" id="9_7iqsd"]
+
+[node name="ShopScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_42hh6")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.85490197, 0.5764706, 0.5372549, 1)
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_fkwdu")
+expand_mode = 3
+
+[node name="Items" type="Control" parent="."]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="BellBuy" type="Control" parent="Items"]
+visible = false
+anchors_preset = 0
+offset_left = 100.000015
+offset_top = 403.00003
+offset_right = 100.000015
+offset_bottom = 403.00003
+scale = Vector2(0.495, 0.495)
+
+[node name="Title" type="Label" parent="Items/BellBuy"]
+layout_mode = 0
+offset_left = 422.22223
+offset_top = -781.8182
+offset_right = 1275.2223
+offset_bottom = -623.8182
+scale = Vector2(0.72, 0.72)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.54509807, 0.45882353, 0.5647059, 1)
+theme_override_constants/line_spacing = 2
+theme_override_constants/shadow_offset_x = 6
+theme_override_constants/shadow_offset_y = 8
+theme_override_constants/outline_size = 42
+theme_override_constants/shadow_outline_size = 31
+theme_override_fonts/font = ExtResource("3_7iqsd")
+theme_override_font_sizes/font_size = 115
+text = "Customer Bell"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="Label" parent="Items/BellBuy"]
+layout_mode = 0
+offset_left = 422.22223
+offset_top = -668.68695
+offset_right = 1275.2223
+offset_bottom = -250.68695
+scale = Vector2(0.72, 0.72)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.54509807, 0.45882353, 0.5647059, 1)
+theme_override_constants/line_spacing = 2
+theme_override_constants/shadow_offset_x = 6
+theme_override_constants/shadow_offset_y = 9
+theme_override_constants/outline_size = 17
+theme_override_constants/shadow_outline_size = 31
+theme_override_fonts/font = ExtResource("4_3icxh")
+theme_override_font_sizes/font_size = 80
+text = "Plays a sound cue whenever a new customer enters the restaurant"
+vertical_alignment = 1
+autowrap_mode = 2
+justification_flags = 171
+
+[node name="Price" type="Label" parent="Items/BellBuy"]
+layout_mode = 0
+offset_left = 1179.798
+offset_top = -707.0708
+offset_right = 2032.7982
+offset_bottom = -289.0708
+scale = Vector2(0.72, 0.72)
+theme_override_colors/font_color = Color(0.8140985, 1, 0.8433892, 1)
+theme_override_colors/font_outline_color = Color(0.4153935, 0.5787343, 0.4703387, 1)
+theme_override_constants/line_spacing = 2
+theme_override_constants/shadow_offset_x = 6
+theme_override_constants/shadow_offset_y = 9
+theme_override_constants/outline_size = 77
+theme_override_constants/shadow_outline_size = 31
+theme_override_fonts/font = ExtResource("3_7iqsd")
+theme_override_font_sizes/font_size = 135
+text = "$100"
+vertical_alignment = 1
+autowrap_mode = 2
+justification_flags = 171
+
+[node name="OvenBoosterBuy" type="Control" parent="Items"]
+visible = false
+anchors_preset = 0
+offset_left = 309.00003
+offset_top = 403.0
+offset_right = 309.00003
+offset_bottom = 403.0
+scale = Vector2(0.495, 0.495)
+
+[node name="Title" type="Label" parent="Items/OvenBoosterBuy"]
+layout_mode = 0
+offset_left = 3.0517578e-05
+offset_top = -781.8182
+offset_right = 853.0001
+offset_bottom = -623.8182
+scale = Vector2(0.72, 0.72)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.54509807, 0.45882353, 0.5647059, 1)
+theme_override_constants/line_spacing = 2
+theme_override_constants/shadow_offset_x = 6
+theme_override_constants/shadow_offset_y = 8
+theme_override_constants/outline_size = 42
+theme_override_constants/shadow_outline_size = 31
+theme_override_fonts/font = ExtResource("3_7iqsd")
+theme_override_font_sizes/font_size = 115
+text = "Oven Booster x"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="Label" parent="Items/OvenBoosterBuy"]
+layout_mode = 0
+offset_left = 3.0517578e-05
+offset_top = -668.68695
+offset_right = 853.0001
+offset_bottom = -250.68695
+scale = Vector2(0.72, 0.72)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.54509807, 0.45882353, 0.5647059, 1)
+theme_override_constants/line_spacing = 2
+theme_override_constants/shadow_offset_x = 6
+theme_override_constants/shadow_offset_y = 9
+theme_override_constants/outline_size = 17
+theme_override_constants/shadow_outline_size = 31
+theme_override_fonts/font = ExtResource("4_3icxh")
+theme_override_font_sizes/font_size = 80
+text = "A button that allows you to speed up the cooking time while pressed"
+vertical_alignment = 1
+autowrap_mode = 2
+justification_flags = 171
+
+[node name="Price" type="Label" parent="Items/OvenBoosterBuy"]
+layout_mode = 0
+offset_left = 757.5758
+offset_top = -707.0708
+offset_right = 1610.576
+offset_bottom = -289.0708
+scale = Vector2(0.72, 0.72)
+theme_override_colors/font_color = Color(0.8140985, 1, 0.8433892, 1)
+theme_override_colors/font_outline_color = Color(0.4153935, 0.5787343, 0.4703387, 1)
+theme_override_constants/line_spacing = 2
+theme_override_constants/shadow_offset_x = 6
+theme_override_constants/shadow_offset_y = 9
+theme_override_constants/outline_size = 77
+theme_override_constants/shadow_outline_size = 31
+theme_override_fonts/font = ExtResource("3_7iqsd")
+theme_override_font_sizes/font_size = 135
+text = "$150"
+vertical_alignment = 1
+autowrap_mode = 2
+justification_flags = 171
+
+[node name="OvenAlarmBuy" type="Control" parent="Items"]
+visible = false
+anchors_preset = 0
+offset_left = 520.0
+offset_top = 403.00003
+offset_right = 520.0
+offset_bottom = 403.00003
+scale = Vector2(0.495, 0.495)
+
+[node name="Title" type="Label" parent="Items/OvenAlarmBuy"]
+layout_mode = 0
+offset_left = -426.26257
+offset_top = -781.8182
+offset_right = 519.7374
+offset_bottom = -623.8182
+scale = Vector2(0.72, 0.72)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.54509807, 0.45882353, 0.5647059, 1)
+theme_override_constants/line_spacing = 2
+theme_override_constants/shadow_offset_x = 6
+theme_override_constants/shadow_offset_y = 8
+theme_override_constants/outline_size = 42
+theme_override_constants/shadow_outline_size = 31
+theme_override_fonts/font = ExtResource("3_7iqsd")
+theme_override_font_sizes/font_size = 115
+text = "Oven Timer x"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="Label" parent="Items/OvenAlarmBuy"]
+layout_mode = 0
+offset_left = -426.26257
+offset_top = -668.68695
+offset_right = 426.73755
+offset_bottom = -250.68695
+scale = Vector2(0.72, 0.72)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.54509807, 0.45882353, 0.5647059, 1)
+theme_override_constants/line_spacing = 2
+theme_override_constants/shadow_offset_x = 6
+theme_override_constants/shadow_offset_y = 9
+theme_override_constants/outline_size = 17
+theme_override_constants/shadow_outline_size = 31
+theme_override_fonts/font = ExtResource("4_3icxh")
+theme_override_font_sizes/font_size = 80
+text = "Alarm starts when the pizza is fully cooked"
+vertical_alignment = 1
+autowrap_mode = 2
+justification_flags = 171
+
+[node name="Price" type="Label" parent="Items/OvenAlarmBuy"]
+layout_mode = 0
+offset_left = 331.3132
+offset_top = -707.0708
+offset_right = 1184.3135
+offset_bottom = -289.0708
+scale = Vector2(0.72, 0.72)
+theme_override_colors/font_color = Color(0.8140985, 1, 0.8433892, 1)
+theme_override_colors/font_outline_color = Color(0.4153935, 0.5787343, 0.4703387, 1)
+theme_override_constants/line_spacing = 2
+theme_override_constants/shadow_offset_x = 6
+theme_override_constants/shadow_offset_y = 9
+theme_override_constants/outline_size = 77
+theme_override_constants/shadow_outline_size = 31
+theme_override_fonts/font = ExtResource("3_7iqsd")
+theme_override_font_sizes/font_size = 135
+text = "$100"
+vertical_alignment = 1
+autowrap_mode = 2
+justification_flags = 171
+
+[node name="PerfDrinkBuy" type="Control" parent="Items"]
+anchors_preset = 0
+offset_left = 726.00006
+offset_top = 403.0
+offset_right = 726.00006
+offset_bottom = 403.0
+scale = Vector2(0.495, 0.495)
+
+[node name="Title" type="Label" parent="Items/PerfDrinkBuy"]
+layout_mode = 0
+offset_left = -842.4243
+offset_top = -781.8182
+offset_right = 103.57568
+offset_bottom = -623.8182
+scale = Vector2(0.72, 0.72)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.54509807, 0.45882353, 0.5647059, 1)
+theme_override_constants/line_spacing = 2
+theme_override_constants/shadow_offset_x = 6
+theme_override_constants/shadow_offset_y = 8
+theme_override_constants/outline_size = 42
+theme_override_constants/shadow_outline_size = 31
+theme_override_fonts/font = ExtResource("3_7iqsd")
+theme_override_font_sizes/font_size = 115
+text = "Drink Pourer"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="Label" parent="Items/PerfDrinkBuy"]
+layout_mode = 0
+offset_left = -842.4243
+offset_top = -668.68695
+offset_right = 10.575806
+offset_bottom = -250.68695
+scale = Vector2(0.72, 0.72)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.54509807, 0.45882353, 0.5647059, 1)
+theme_override_constants/line_spacing = 2
+theme_override_constants/shadow_offset_x = 6
+theme_override_constants/shadow_offset_y = 9
+theme_override_constants/outline_size = 17
+theme_override_constants/shadow_outline_size = 31
+theme_override_fonts/font = ExtResource("4_3icxh")
+theme_override_font_sizes/font_size = 80
+text = "Pours  the perferct drink everytime"
+vertical_alignment = 1
+autowrap_mode = 2
+justification_flags = 171
+
+[node name="Price" type="Label" parent="Items/PerfDrinkBuy"]
+layout_mode = 0
+offset_left = -84.84863
+offset_top = -707.0708
+offset_right = 768.1516
+offset_bottom = -289.0708
+scale = Vector2(0.72, 0.72)
+theme_override_colors/font_color = Color(0.8140985, 1, 0.8433892, 1)
+theme_override_colors/font_outline_color = Color(0.4153935, 0.5787343, 0.4703387, 1)
+theme_override_constants/line_spacing = 2
+theme_override_constants/shadow_offset_x = 6
+theme_override_constants/shadow_offset_y = 9
+theme_override_constants/outline_size = 77
+theme_override_constants/shadow_outline_size = 31
+theme_override_fonts/font = ExtResource("3_7iqsd")
+theme_override_font_sizes/font_size = 135
+text = "$150"
+vertical_alignment = 1
+autowrap_mode = 2
+justification_flags = 171
+
+[node name="BellBuy2" type="Sprite2D" parent="Items"]
+visible = false
+position = Vector2(278, 403.5)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("5_a6bpy")
+
+[node name="OvenAlarmBuy2" type="Sprite2D" parent="Items"]
+visible = false
+position = Vector2(278, 403.5)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("6_wsk4o")
+
+[node name="OvenBoosterBuy2" type="Sprite2D" parent="Items"]
+visible = false
+position = Vector2(278, 403.5)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("7_smcpb")
+
+[node name="PerfDrinkBuy2" type="Sprite2D" parent="Items"]
+visible = false
+position = Vector2(278, 403.5)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("8_qo6fm")
+
+[node name="Buy" type="Label" parent="."]
+layout_mode = 0
+offset_left = 452.99997
+offset_top = 136.0
+offset_right = 1289.0
+offset_bottom = 294.0
+scale = Vector2(0.72, 0.72)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.54509807, 0.45882353, 0.5647059, 1)
+theme_override_constants/line_spacing = 2
+theme_override_constants/shadow_offset_x = 6
+theme_override_constants/shadow_offset_y = 9
+theme_override_constants/outline_size = 17
+theme_override_constants/shadow_outline_size = 31
+theme_override_fonts/font = ExtResource("3_7iqsd")
+theme_override_font_sizes/font_size = 40
+text = "Buy"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="funds" type="Label" parent="."]
+layout_mode = 0
+offset_left = 275.99994
+offset_top = 533.00006
+offset_right = 1112.0
+offset_bottom = 691.00006
+scale = Vector2(0.72, 0.72)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.54509807, 0.45882353, 0.5647059, 1)
+theme_override_constants/line_spacing = 2
+theme_override_constants/shadow_offset_x = 6
+theme_override_constants/shadow_offset_y = 9
+theme_override_constants/outline_size = 17
+theme_override_constants/shadow_outline_size = 31
+theme_override_fonts/font = ExtResource("3_7iqsd")
+theme_override_font_sizes/font_size = 31
+text = "Total funds: xx"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ResumeBtn" type="Button" parent="."]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 23.0
+offset_right = 645.0
+offset_bottom = 178.0
+scale = Vector2(0.29999986, 0.33913028)
+text = "
+"
+icon = ExtResource("9_7iqsd")
+flat = true
+
+[node name="Label" type="Label" parent="ResumeBtn"]
+layout_mode = 0
+offset_left = 134.0
+offset_top = 21.153845
+offset_right = 437.0
+offset_bottom = 139.15384
+theme_override_fonts/font = ExtResource("4_3icxh")
+theme_override_font_sizes/font_size = 86
+text = "resume"
+horizontal_alignment = 1
+
+[connection signal="pressed" from="ResumeBtn" to="." method="_on_resume_btn_pressed"]

@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://bqb6m2a0wa5u2"]
+
+[ext_resource type="Script" uid="uid://xmlfx1jh7wq6" path="res://draggable_topping.gd" id="1_v33w5"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ilnqi"]
+
+[node name="DraggableTopping" type="Area2D"]
+script = ExtResource("1_v33w5")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_ilnqi")
+
+[connection signal="input_event" from="." to="." method="_on_input_event"]

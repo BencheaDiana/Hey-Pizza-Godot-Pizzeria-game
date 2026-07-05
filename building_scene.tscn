@@ -1,0 +1,485 @@
+[gd_scene load_steps=25 format=3 uid="uid://djf0r7bbrka36"]
+
+[ext_resource type="Script" uid="uid://bk0q5o10gseoo" path="res://building_scene.gd" id="1_wff6t"]
+[ext_resource type="Texture2D" uid="uid://c1v3bff71ibl7" path="res://assets/corn_container.png" id="19_fke6a"]
+[ext_resource type="Texture2D" uid="uid://do2pi5550d5f7" path="res://assets/ham_container.png" id="20_emhh2"]
+[ext_resource type="Texture2D" uid="uid://clx44acsfr5xv" path="res://assets/pineapple_container.png" id="21_426de"]
+[ext_resource type="Texture2D" uid="uid://bx6n34qappxcq" path="res://assets/pepper_container.png" id="22_leu86"]
+[ext_resource type="Texture2D" uid="uid://piqw26cguf10" path="res://assets/raw_fluffy_dough.png" id="24_emhh2"]
+[ext_resource type="Texture2D" uid="uid://d4ktuvfhwnidh" path="res://assets/build_bg.png" id="bg_build"]
+[ext_resource type="Texture2D" uid="uid://c75f2jwugfvd2" path="res://assets/fluffy_dough_can.png" id="can_fdough"]
+[ext_resource type="Texture2D" uid="uid://djfe7r4iu1ygh" path="res://assets/hot_sauce_can.png" id="can_hsauce"]
+[ext_resource type="Texture2D" uid="uid://5lb6e8346g7k" path="res://assets/normal_cheese.png" id="can_ncheese"]
+[ext_resource type="Texture2D" uid="uid://drgcp5o3vbuve" path="res://assets/normal_dough_can.png" id="can_ndough"]
+[ext_resource type="Texture2D" uid="uid://dfpqqx1ikn1if" path="res://assets/red_sauce_can.png" id="can_rsauce"]
+[ext_resource type="Texture2D" uid="uid://d308itpxgg38g" path="res://assets/vegan_cheese.png" id="can_vcheese"]
+[ext_resource type="Texture2D" uid="uid://bb4xixhkcsvkk" path="res://assets/cancel_btn.png" id="c_cancel"]
+[ext_resource type="Texture2D" uid="uid://deq6afmxe6h7n" path="res://assets/mushroom_container.png" id="c_mush"]
+[ext_resource type="Texture2D" uid="uid://ceym6nplnhwnf" path="res://assets/olive_container.png" id="c_olive"]
+[ext_resource type="Texture2D" uid="uid://leghnlvdnsyk" path="res://assets/pepperoni_container.png" id="c_pep"]
+[ext_resource type="Texture2D" uid="uid://6mg2av550t7d" path="res://assets/slide_btn.png" id="c_slide"]
+[ext_resource type="Texture2D" uid="uid://b04k8py77mc3s" path="res://assets/fluffy_dough_icon.png" id="ic_fdough"]
+[ext_resource type="Texture2D" uid="uid://bxsasl1oc7qaf" path="res://assets/hot_sauce_icon.png" id="ic_hsauce"]
+[ext_resource type="Texture2D" uid="uid://px565push75h" path="res://assets/normal_dough_icon.png" id="ic_ndough"]
+[ext_resource type="Texture2D" uid="uid://bdd16a4qvd4gv" path="res://assets/red_sauce_icon.png" id="ic_rsauce"]
+[ext_resource type="Texture2D" uid="uid://bkjtj5kc3yar3" path="res://assets/wood_slider.png" id="paddle"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ja0ej"]
+radius = 204.1089
+
+[node name="BuildingScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_wff6t")
+
+[node name="BgImage" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("bg_build")
+expand_mode = 1
+
+[node name="PaddleImg" type="TextureRect" parent="."]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+mouse_filter = 2
+texture = ExtResource("paddle")
+expand_mode = 1
+
+[node name="Pizza Plate" type="Node2D" parent="."]
+
+[node name="NormalDough" type="Sprite2D" parent="Pizza Plate"]
+visible = false
+position = Vector2(576, 330)
+
+[node name="FluffyDough" type="Sprite2D" parent="Pizza Plate"]
+visible = false
+position = Vector2(576, 330)
+
+[node name="Sauce" type="Sprite2D" parent="Pizza Plate"]
+visible = false
+position = Vector2(576, 330)
+
+[node name="CheeseRaw" type="Sprite2D" parent="Pizza Plate"]
+visible = false
+position = Vector2(576, 330)
+
+[node name="CheeseVRaw" type="Sprite2D" parent="Pizza Plate"]
+visible = false
+position = Vector2(576, 330)
+
+[node name="ToppingContainer" type="Node2D" parent="Pizza Plate"]
+
+[node name="PizzaDropZone" type="Area2D" parent="Pizza Plate"]
+position = Vector2(576, 344)
+scale = Vector2(0.880191, 0.88907814)
+
+[node name="PizzaDropZone" type="CollisionShape2D" parent="Pizza Plate/PizzaDropZone"]
+position = Vector2(6.1035156e-05, 0)
+scale = Vector2(1, 0.63999945)
+shape = SubResource("CircleShape2D_ja0ej")
+
+[node name="DoughStep" type="Control" parent="."]
+visible = false
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="NormalCan" type="TextureRect" parent="DoughStep"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 24.0
+offset_bottom = 24.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("can_ndough")
+expand_mode = 1
+
+[node name="NormalIcon" type="TextureRect" parent="DoughStep"]
+visible = false
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("ic_ndough")
+expand_mode = 1
+
+[node name="FluffyCan" type="TextureRect" parent="DoughStep"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -19.0
+offset_top = 69.0
+offset_right = -19.0
+offset_bottom = 69.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("can_fdough")
+expand_mode = 1
+
+[node name="FluffyIcon" type="TextureRect" parent="DoughStep"]
+visible = false
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("ic_fdough")
+expand_mode = 1
+
+[node name="NormalBtn" type="Button" parent="DoughStep"]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 176.0
+offset_top = 125.0
+offset_right = 317.0
+offset_bottom = 266.0
+
+[node name="FluffyBtn" type="Button" parent="DoughStep"]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 95.0
+offset_top = 362.0
+offset_right = 237.0
+offset_bottom = 503.0
+
+[node name="SauceStep" type="Control" parent="."]
+visible = false
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="RedCan" type="TextureRect" parent="SauceStep"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 24.0
+offset_bottom = 24.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("can_rsauce")
+expand_mode = 1
+
+[node name="RedIcon" type="TextureRect" parent="SauceStep"]
+visible = false
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("ic_rsauce")
+expand_mode = 1
+
+[node name="HotCan" type="TextureRect" parent="SauceStep"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -19.0
+offset_top = 69.0
+offset_right = -19.0
+offset_bottom = 69.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("can_hsauce")
+expand_mode = 1
+
+[node name="HotIcon" type="TextureRect" parent="SauceStep"]
+visible = false
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("ic_hsauce")
+expand_mode = 1
+
+[node name="RedBtn" type="Button" parent="SauceStep"]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 176.0
+offset_top = 125.0
+offset_right = 317.0
+offset_bottom = 266.0
+
+[node name="HotBtn" type="Button" parent="SauceStep"]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 95.0
+offset_top = 362.0
+offset_right = 236.0
+offset_bottom = 504.0
+
+[node name="CheeseStep" type="Control" parent="."]
+visible = false
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="NormalCan" type="TextureRect" parent="CheeseStep"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 24.0
+offset_bottom = 24.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("can_ncheese")
+expand_mode = 1
+
+[node name="VeganCan" type="TextureRect" parent="CheeseStep"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -19.0
+offset_top = 69.0
+offset_right = -19.0
+offset_bottom = 69.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("can_vcheese")
+expand_mode = 1
+
+[node name="NormalBtn" type="Button" parent="CheeseStep"]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 176.0
+offset_top = 125.0
+offset_right = 317.0
+offset_bottom = 266.0
+
+[node name="VeganBtn" type="Button" parent="CheeseStep"]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 95.0
+offset_top = 362.0
+offset_right = 237.0
+offset_bottom = 503.0
+
+[node name="CancelOverlay" type="Control" parent="."]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="CancelImg" type="TextureRect" parent="CancelOverlay"]
+layout_mode = 0
+offset_left = 799.0
+offset_top = 175.0
+offset_right = 891.0
+offset_bottom = 276.0
+mouse_filter = 2
+texture = ExtResource("c_cancel")
+
+[node name="CancelBtn" type="Button" parent="CancelOverlay"]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 802.0
+offset_top = 178.0
+offset_right = 888.0
+offset_bottom = 274.0
+
+[node name="ToppingStep" type="Control" parent="."]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="PepImg" type="TextureRect" parent="ToppingStep"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -13.0
+offset_top = 90.0
+offset_right = -13.0
+offset_bottom = 90.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("c_pep")
+expand_mode = 1
+
+[node name="MushImg" type="TextureRect" parent="ToppingStep"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1.0
+offset_top = 46.0
+offset_right = 1.0
+offset_bottom = 46.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("c_mush")
+expand_mode = 1
+
+[node name="OliveImg" type="TextureRect" parent="ToppingStep"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 26.0
+offset_top = 50.0
+offset_right = 26.0
+offset_bottom = 50.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("c_olive")
+expand_mode = 1
+
+[node name="SlideImg" type="TextureRect" parent="ToppingStep"]
+layout_mode = 0
+offset_left = 945.0
+offset_top = 460.0
+offset_right = 1140.0
+offset_bottom = 535.0
+mouse_filter = 2
+texture = ExtResource("c_slide")
+
+[node name="PepBtn" type="Button" parent="ToppingStep"]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 169.0
+offset_top = 159.0
+offset_right = 311.0
+offset_bottom = 301.0
+
+[node name="MushBtn" type="Button" parent="ToppingStep"]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 128.0
+offset_top = 313.0
+offset_right = 269.0
+offset_bottom = 455.0
+
+[node name="OliveBtn" type="Button" parent="ToppingStep"]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 110.0
+offset_top = 463.0
+offset_right = 252.0
+offset_bottom = 605.0
+
+[node name="ConfirmBtn" type="Button" parent="ToppingStep"]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 947.0
+offset_top = 463.0
+offset_right = 1138.0
+offset_bottom = 533.0
+
+[node name="CornContainer" type="Sprite2D" parent="ToppingStep"]
+position = Vector2(309.14017, 86.52015)
+scale = Vector2(1.25, 1.25)
+texture = ExtResource("19_fke6a")
+
+[node name="CornBtn" type="Button" parent="ToppingStep/CornContainer"]
+modulate = Color(1, 1, 1, 0)
+offset_left = -49.712135
+offset_top = -54.816124
+offset_right = 92.287865
+offset_bottom = 87.183876
+scale = Vector2(0.74399996, 0.74399996)
+
+[node name="HamContainer" type="Sprite2D" parent="ToppingStep"]
+position = Vector2(309.14017, 85.52015)
+scale = Vector2(1.25, 1.25)
+texture = ExtResource("20_emhh2")
+
+[node name="HamBtn" type="Button" parent="ToppingStep/HamContainer"]
+modulate = Color(1, 1, 1, 0)
+offset_left = -49.712135
+offset_top = -54.816124
+offset_right = 92.287865
+offset_bottom = 87.183876
+scale = Vector2(0.74399996, 0.74399996)
+
+[node name="PineappleContainer" type="Sprite2D" parent="ToppingStep"]
+position = Vector2(309.14017, 83.52015)
+scale = Vector2(1.25, 1.25)
+texture = ExtResource("21_426de")
+
+[node name="PineappleBtn" type="Button" parent="ToppingStep/PineappleContainer"]
+modulate = Color(1, 1, 1, 0)
+offset_left = -49.712135
+offset_top = -54.816124
+offset_right = 92.287865
+offset_bottom = 87.183876
+scale = Vector2(0.74399996, 0.74399996)
+
+[node name="PepperContainer" type="Sprite2D" parent="ToppingStep"]
+position = Vector2(310.14017, 84.52015)
+scale = Vector2(1.25, 1.25)
+texture = ExtResource("22_leu86")
+
+[node name="PepperBtn" type="Button" parent="ToppingStep/PepperContainer"]
+modulate = Color(1, 1, 1, 0)
+offset_left = -49.712135
+offset_top = -54.816124
+offset_right = 92.287865
+offset_bottom = 87.183876
+scale = Vector2(0.74399996, 0.74399996)
+
+[node name="RawFluffyDough" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(576, 330)
+texture = ExtResource("24_emhh2")
+
+[connection signal="pressed" from="DoughStep/NormalBtn" to="." method="_on_normal_dough_pressed"]
+[connection signal="pressed" from="DoughStep/FluffyBtn" to="." method="_on_fluffy_dough_pressed"]
+[connection signal="pressed" from="SauceStep/RedBtn" to="." method="_on_red_sauce_pressed"]
+[connection signal="pressed" from="SauceStep/HotBtn" to="." method="_on_hot_sauce_pressed"]
+[connection signal="pressed" from="CheeseStep/NormalBtn" to="." method="_on_normal_cheese_pressed"]
+[connection signal="pressed" from="CheeseStep/VeganBtn" to="." method="_on_vegan_cheese_pressed"]
+[connection signal="pressed" from="CancelOverlay/CancelBtn" to="." method="_on_cancel_pressed"]
+[connection signal="button_down" from="ToppingStep/PepBtn" to="." method="_on_pep_pressed"]
+[connection signal="button_down" from="ToppingStep/MushBtn" to="." method="_on_mush_pressed"]
+[connection signal="button_down" from="ToppingStep/OliveBtn" to="." method="_on_olive_pressed"]
+[connection signal="pressed" from="ToppingStep/ConfirmBtn" to="." method="_on_confirm_pressed"]
+[connection signal="pressed" from="ToppingStep/CornContainer/CornBtn" to="." method="_on_corn_btn_pressed"]
+[connection signal="pressed" from="ToppingStep/HamContainer/HamBtn" to="." method="_on_ham_btn_pressed"]
+[connection signal="pressed" from="ToppingStep/PineappleContainer/PineappleBtn" to="." method="_on_pineapple_btn_pressed"]
+[connection signal="pressed" from="ToppingStep/PepperContainer/PepperBtn" to="." method="_on_pepper_btn_pressed"]

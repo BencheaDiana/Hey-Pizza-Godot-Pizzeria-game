@@ -1,0 +1,410 @@
+[gd_scene load_steps=35 format=3 uid="uid://btn0opy8qax50"]
+
+[ext_resource type="Script" uid="uid://s6uflgcgm2g0" path="res://table_scene.gd" id="1_u7gne"]
+[ext_resource type="Texture2D" uid="uid://dxa6inlfl1fek" path="res://assets/order_bg.png" id="2_kf0t7"]
+[ext_resource type="Texture2D" uid="uid://bxmwyn06ih5ey" path="res://assets/char1_inspect.png" id="3_a6s8a"]
+[ext_resource type="Texture2D" uid="uid://dysnfrtg2tcri" path="res://assets/char1_angry.png" id="4_34nnb"]
+[ext_resource type="Texture2D" uid="uid://bx4k735vgahir" path="res://assets/ounterc.png" id="4_fm8m8"]
+[ext_resource type="Texture2D" uid="uid://d4hlpdkmw5fu8" path="res://assets/char2_inspect.png" id="5_n8gu6"]
+[ext_resource type="Texture2D" uid="uid://cpho34vtoc3pq" path="res://assets/tray_back.png" id="5_vbgow"]
+[ext_resource type="Texture2D" uid="uid://cjspt8gu4ocxd" path="res://assets/char2_angry.png" id="6_2rp2f"]
+[ext_resource type="Texture2D" uid="uid://pe37cdl6m2ks" path="res://assets/tray_front.png" id="6_brf1b"]
+[ext_resource type="Texture2D" uid="uid://bs6q4vqg0vha" path="res://assets/tips.png" id="7_01o8r"]
+[ext_resource type="Texture2D" uid="uid://b5y6okd1j5x36" path="res://assets/char3_inspect.png" id="7_or8mh"]
+[ext_resource type="Texture2D" uid="uid://biusb6uua8fub" path="res://assets/char3_angry.png" id="8_1xvqa"]
+[ext_resource type="Texture2D" uid="uid://b0natdc4ao22p" path="res://assets/score_bubble.png" id="8_tscco"]
+[ext_resource type="Texture2D" uid="uid://cxyrlxg5dyfw8" path="res://assets/char1_happy.png" id="9_db8il"]
+[ext_resource type="Texture2D" uid="uid://8flyswvtwete" path="res://assets/patience_bubble.png" id="9_n8pai"]
+[ext_resource type="Texture2D" uid="uid://d4fafyiatrjq4" path="res://assets/drink_bubble.png" id="10_ah4o5"]
+[ext_resource type="Texture2D" uid="uid://h2d1li3xqlr6" path="res://assets/char2_happy.png" id="10_e7g13"]
+[ext_resource type="Texture2D" uid="uid://biesoi0ftusky" path="res://assets/build_bubble.png" id="11_ndffq"]
+[ext_resource type="Texture2D" uid="uid://cnyakki5ogb6l" path="res://assets/char3_happy.png" id="11_syppp"]
+[ext_resource type="Texture2D" uid="uid://biaqe3bjyrly8" path="res://assets/char1_talk2.png" id="12_3auah"]
+[ext_resource type="Texture2D" uid="uid://bpj1vukff6cik" path="res://assets/bake_bubble.png" id="12_o7kc6"]
+[ext_resource type="Texture2D" uid="uid://cp72iobrwefoe" path="res://assets/char2_talk2.png" id="13_7jaws"]
+[ext_resource type="Texture2D" uid="uid://cyu6rox6gxvhl" path="res://assets/char3_talk2.png" id="14_vbbvg"]
+[ext_resource type="Texture2D" uid="uid://ck0sqc7k4xi4x" path="res://assets/char1_talk1.png" id="15_our24"]
+[ext_resource type="Texture2D" uid="uid://dawc6uigyy7s2" path="res://assets/char1_talk3.png" id="16_oc0lh"]
+[ext_resource type="Texture2D" uid="uid://deedeasjis52a" path="res://assets/char2_talk1.png" id="17_tgp1r"]
+[ext_resource type="Texture2D" uid="uid://cxukg6t54jqct" path="res://assets/char2_talk3.png" id="18_t4xra"]
+[ext_resource type="Texture2D" uid="uid://ccp6qf6anjgjn" path="res://assets/char3_talk1.png" id="19_5l77c"]
+[ext_resource type="Texture2D" uid="uid://dr74babxvu6tq" path="res://assets/coin.png" id="20_e7g13"]
+[ext_resource type="Texture2D" uid="uid://btnbnq2df35c7" path="res://assets/char3_talk3.png" id="20_idlre"]
+[ext_resource type="FontFile" uid="uid://byjpr4xf5275s" path="res://assets/07nikumaru.ttf" id="21_font"]
+[ext_resource type="Texture2D" uid="uid://c0g3wngjxhac8" path="res://assets/glass/glass_back.png" id="32_2rp2f"]
+[ext_resource type="Texture2D" uid="uid://wevuj5gfwb2y" path="res://cooked_pizza_fluffy_dough_hotsauce.png" id="34_1xvqa"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_881fw"]
+animations = [{
+"frames": [{
+"duration": 8.0,
+"texture": ExtResource("3_a6s8a")
+}, {
+"duration": 4.0,
+"texture": ExtResource("4_34nnb")
+}],
+"loop": false,
+"name": &"angry1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 8.0,
+"texture": ExtResource("5_n8gu6")
+}, {
+"duration": 4.0,
+"texture": ExtResource("6_2rp2f")
+}],
+"loop": false,
+"name": &"angry2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 8.0,
+"texture": ExtResource("7_or8mh")
+}, {
+"duration": 4.0,
+"texture": ExtResource("8_1xvqa")
+}],
+"loop": true,
+"name": &"angry3",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 8.0,
+"texture": ExtResource("3_a6s8a")
+}, {
+"duration": 4.0,
+"texture": ExtResource("9_db8il")
+}],
+"loop": false,
+"name": &"happy1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 8.0,
+"texture": ExtResource("5_n8gu6")
+}, {
+"duration": 4.0,
+"texture": ExtResource("10_e7g13")
+}],
+"loop": false,
+"name": &"happy2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 8.0,
+"texture": ExtResource("7_or8mh")
+}, {
+"duration": 4.0,
+"texture": ExtResource("11_syppp")
+}],
+"loop": true,
+"name": &"happy3",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 8.0,
+"texture": ExtResource("3_a6s8a")
+}, {
+"duration": 4.0,
+"texture": ExtResource("12_3auah")
+}],
+"loop": false,
+"name": &"neutral1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 8.0,
+"texture": ExtResource("5_n8gu6")
+}, {
+"duration": 4.0,
+"texture": ExtResource("13_7jaws")
+}],
+"loop": false,
+"name": &"neutral2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 8.0,
+"texture": ExtResource("7_or8mh")
+}, {
+"duration": 4.0,
+"texture": ExtResource("14_vbbvg")
+}],
+"loop": true,
+"name": &"neutral3",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 2.0,
+"texture": ExtResource("15_our24")
+}, {
+"duration": 2.0,
+"texture": ExtResource("12_3auah")
+}, {
+"duration": 2.0,
+"texture": ExtResource("16_oc0lh")
+}],
+"loop": true,
+"name": &"talk1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 2.0,
+"texture": ExtResource("17_tgp1r")
+}, {
+"duration": 2.0,
+"texture": ExtResource("13_7jaws")
+}, {
+"duration": 2.0,
+"texture": ExtResource("18_t4xra")
+}],
+"loop": true,
+"name": &"talk2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 2.0,
+"texture": ExtResource("19_5l77c")
+}, {
+"duration": 2.0,
+"texture": ExtResource("14_vbbvg")
+}, {
+"duration": 2.0,
+"texture": ExtResource("20_idlre")
+}],
+"loop": true,
+"name": &"talk3",
+"speed": 5.0
+}]
+
+[node name="TableScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_u7gne")
+
+[node name="RatingLabel" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 40
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 2.0
+one_shot = true
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_kf0t7")
+expand_mode = 5
+
+[node name="Animations" type="AnimatedSprite2D" parent="."]
+position = Vector2(669, 372)
+sprite_frames = SubResource("SpriteFrames_881fw")
+animation = &"angry1"
+
+[node name="Desk" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 614.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_fm8m8")
+expand_mode = 3
+
+[node name="TrayBack" type="Sprite2D" parent="."]
+position = Vector2(420.4, 425.6)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("5_vbgow")
+
+[node name="TrayFront" type="Sprite2D" parent="."]
+position = Vector2(417.4, 421.6)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("6_brf1b")
+
+[node name="Tips" type="Sprite2D" parent="."]
+position = Vector2(936, 449)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("7_01o8r")
+
+[node name="ScoreBubble" type="Sprite2D" parent="."]
+position = Vector2(432, 342)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("8_tscco")
+
+[node name="PatienceBubble" type="Sprite2D" parent="."]
+position = Vector2(386, 577.25)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("9_n8pai")
+
+[node name="DrinkBubble" type="Sprite2D" parent="."]
+position = Vector2(781, 577.25)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("10_ah4o5")
+
+[node name="BuildBubble" type="Sprite2D" parent="."]
+position = Vector2(514, 577.25)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("11_ndffq")
+
+[node name="BakeBubble" type="Sprite2D" parent="."]
+position = Vector2(648, 577.25)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("12_o7kc6")
+
+[node name="TipsBubble" type="Sprite2D" parent="."]
+position = Vector2(938, 331)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("8_tscco")
+
+[node name="Coin" type="Sprite2D" parent="."]
+position = Vector2(934, 369)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("20_e7g13")
+
+[node name="Coin2" type="Sprite2D" parent="."]
+position = Vector2(951, 345)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("20_e7g13")
+
+[node name="Coin3" type="Sprite2D" parent="."]
+position = Vector2(924, 331)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("20_e7g13")
+
+[node name="PatienceLbl" type="Label" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 341.0
+offset_top = 551.0
+offset_right = 431.0
+offset_bottom = 591.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.6)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("21_font")
+theme_override_font_sizes/font_size = 28
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BuildLbl" type="Label" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 469.0
+offset_top = 551.0
+offset_right = 559.0
+offset_bottom = 591.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.6)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("21_font")
+theme_override_font_sizes/font_size = 28
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BakeLbl" type="Label" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 603.0
+offset_top = 551.0
+offset_right = 693.0
+offset_bottom = 591.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.6)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("21_font")
+theme_override_font_sizes/font_size = 28
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DrinkLbl" type="Label" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 736.0
+offset_top = 551.0
+offset_right = 826.0
+offset_bottom = 591.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.6)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("21_font")
+theme_override_font_sizes/font_size = 28
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ScoreLbl" type="Label" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 377.0
+offset_top = 311.0
+offset_right = 487.0
+offset_bottom = 361.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.6)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("21_font")
+theme_override_font_sizes/font_size = 36
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TipsLbl" type="Label" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 888.0
+offset_top = 301.0
+offset_right = 988.0
+offset_bottom = 341.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.6)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("21_font")
+theme_override_font_sizes/font_size = 26
+text = "aa"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="GlassBack" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(492.54, 450)
+scale = Vector2(0.44, 0.44)
+texture = ExtResource("32_2rp2f")
+
+[node name="CookedPizzaFluffyDoughHotsauce" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(400, 470)
+scale = Vector2(0.20000124, 0.20000124)
+texture = ExtResource("34_1xvqa")

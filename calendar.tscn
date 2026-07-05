@@ -1,0 +1,739 @@
+[gd_scene load_steps=5 format=3 uid="uid://cacl3xgcgr1yb"]
+
+[ext_resource type="Texture2D" uid="uid://nxhgn016nain" path="res://assets/calendar_bg.png" id="1_74sj6"]
+[ext_resource type="FontFile" uid="uid://byjpr4xf5275s" path="res://assets/07nikumaru.ttf" id="2_use5m"]
+[ext_resource type="Texture2D" uid="uid://5tmfrp3hyjpf" path="res://assets/cross_calendar.png" id="3_6t0ex"]
+[ext_resource type="Script" path="res://calendar.gd" id="4_calscript"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("4_calscript")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_74sj6")
+expand_mode = 1
+
+[node name="Season_Day" type="Label" parent="."]
+layout_mode = 0
+offset_left = 302.0
+offset_top = 35.0
+offset_right = 867.0
+offset_bottom = 96.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.4875015, 0.7177743, 0.8137968, 1)
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 5
+theme_override_constants/outline_size = 12
+theme_override_constants/shadow_outline_size = 14
+theme_override_fonts/font = ExtResource("2_use5m")
+theme_override_font_sizes/font_size = 60
+text = "Spring, monday 1"
+horizontal_alignment = 1
+
+[node name="calendar1" type="Control" parent="."]
+anchors_preset = 0
+offset_top = -384.0
+offset_right = 40.0
+offset_bottom = -344.0
+
+[node name="mon" type="Label" parent="calendar1"]
+layout_mode = 0
+offset_left = 237.0
+offset_top = 501.0
+offset_right = 302.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.4875015, 0.7177743, 0.8137968, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("2_use5m")
+theme_override_font_sizes/font_size = 31
+text = "mon"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar1/mon"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("3_6t0ex")
+
+[node name="tue" type="Label" parent="calendar1"]
+layout_mode = 0
+offset_left = 342.0
+offset_top = 501.0
+offset_right = 407.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.4875015, 0.7177743, 0.8137968, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("2_use5m")
+theme_override_font_sizes/font_size = 31
+text = "tue"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar1/tue"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("3_6t0ex")
+
+[node name="wed" type="Label" parent="calendar1"]
+layout_mode = 0
+offset_left = 447.0
+offset_top = 501.0
+offset_right = 512.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.4875015, 0.7177743, 0.8137968, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("2_use5m")
+theme_override_font_sizes/font_size = 31
+text = "wed"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar1/wed"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("3_6t0ex")
+
+[node name="thu" type="Label" parent="calendar1"]
+layout_mode = 0
+offset_left = 556.0
+offset_top = 501.0
+offset_right = 621.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.4875015, 0.7177743, 0.8137968, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("2_use5m")
+theme_override_font_sizes/font_size = 31
+text = "thu"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar1/thu"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("3_6t0ex")
+
+[node name="fri" type="Label" parent="calendar1"]
+layout_mode = 0
+offset_left = 662.0
+offset_top = 501.0
+offset_right = 727.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(0.7245079, 0.9424689, 0.73679966, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.13800165, 0.2727432, 0.1722182, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("2_use5m")
+theme_override_font_sizes/font_size = 31
+text = "fri"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar1/fri"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("3_6t0ex")
+
+[node name="sat" type="Label" parent="calendar1"]
+layout_mode = 0
+offset_left = 767.0
+offset_top = 501.0
+offset_right = 832.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(1, 0.8165956, 0.8280293, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.6111212, 0, 0.2032282, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("2_use5m")
+theme_override_font_sizes/font_size = 31
+text = "sat"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar1/sat"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("3_6t0ex")
+
+[node name="sun" type="Label" parent="calendar1"]
+layout_mode = 0
+offset_left = 874.0
+offset_top = 501.0
+offset_right = 939.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(1, 0.8165956, 0.8280293, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.6111212, 0, 0.2032282, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("2_use5m")
+theme_override_font_sizes/font_size = 31
+text = "sun"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar1/sun"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("3_6t0ex")
+
+[node name="calendar2" type="Control" parent="."]
+anchors_preset = 0
+offset_top = -270.0
+offset_right = 40.0
+offset_bottom = -230.0
+
+[node name="mon" type="Label" parent="calendar2"]
+layout_mode = 0
+offset_left = 237.0
+offset_top = 501.0
+offset_right = 302.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.4875015, 0.7177743, 0.8137968, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("2_use5m")
+theme_override_font_sizes/font_size = 31
+text = "mon"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar2/mon"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("3_6t0ex")
+
+[node name="tue" type="Label" parent="calendar2"]
+layout_mode = 0
+offset_left = 342.0
+offset_top = 501.0
+offset_right = 407.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.4875015, 0.7177743, 0.8137968, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("2_use5m")
+theme_override_font_sizes/font_size = 31
+text = "tue"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar2/tue"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("3_6t0ex")
+
+[node name="wed" type="Label" parent="calendar2"]
+layout_mode = 0
+offset_left = 447.0
+offset_top = 501.0
+offset_right = 512.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.4875015, 0.7177743, 0.8137968, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("2_use5m")
+theme_override_font_sizes/font_size = 31
+text = "wed"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar2/wed"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("3_6t0ex")
+
+[node name="thu" type="Label" parent="calendar2"]
+layout_mode = 0
+offset_left = 556.0
+offset_top = 501.0
+offset_right = 621.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.4875015, 0.7177743, 0.8137968, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("2_use5m")
+theme_override_font_sizes/font_size = 31
+text = "thu"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar2/thu"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("3_6t0ex")
+
+[node name="fri" type="Label" parent="calendar2"]
+layout_mode = 0
+offset_left = 662.0
+offset_top = 501.0
+offset_right = 727.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(0.7245079, 0.9424689, 0.73679966, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.13800165, 0.2727432, 0.1722182, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("2_use5m")
+theme_override_font_sizes/font_size = 31
+text = "fri"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar2/fri"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("3_6t0ex")
+
+[node name="sat" type="Label" parent="calendar2"]
+layout_mode = 0
+offset_left = 767.0
+offset_top = 501.0
+offset_right = 832.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(1, 0.8165956, 0.8280293, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.6111212, 0, 0.2032282, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("2_use5m")
+theme_override_font_sizes/font_size = 31
+text = "sat"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar2/sat"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("3_6t0ex")
+
+[node name="sun" type="Label" parent="calendar2"]
+layout_mode = 0
+offset_left = 874.0
+offset_top = 501.0
+offset_right = 939.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(1, 0.8165956, 0.8280293, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.6111212, 0, 0.2032282, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("2_use5m")
+theme_override_font_sizes/font_size = 31
+text = "sun"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar2/sun"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("3_6t0ex")
+
+[node name="calendar3" type="Control" parent="."]
+anchors_preset = 0
+offset_top = -157.0
+offset_right = 40.0
+offset_bottom = -117.0
+
+[node name="mon" type="Label" parent="calendar3"]
+layout_mode = 0
+offset_left = 237.0
+offset_top = 501.0
+offset_right = 302.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.4875015, 0.7177743, 0.8137968, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("2_use5m")
+theme_override_font_sizes/font_size = 31
+text = "mon"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar3/mon"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("3_6t0ex")
+
+[node name="tue" type="Label" parent="calendar3"]
+layout_mode = 0
+offset_left = 342.0
+offset_top = 501.0
+offset_right = 407.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.4875015, 0.7177743, 0.8137968, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("2_use5m")
+theme_override_font_sizes/font_size = 31
+text = "tue"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar3/tue"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("3_6t0ex")
+
+[node name="wed" type="Label" parent="calendar3"]
+layout_mode = 0
+offset_left = 447.0
+offset_top = 501.0
+offset_right = 512.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.4875015, 0.7177743, 0.8137968, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("2_use5m")
+theme_override_font_sizes/font_size = 31
+text = "wed"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar3/wed"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("3_6t0ex")
+
+[node name="thu" type="Label" parent="calendar3"]
+layout_mode = 0
+offset_left = 556.0
+offset_top = 501.0
+offset_right = 621.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.4875015, 0.7177743, 0.8137968, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("2_use5m")
+theme_override_font_sizes/font_size = 31
+text = "thu"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar3/thu"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("3_6t0ex")
+
+[node name="fri" type="Label" parent="calendar3"]
+layout_mode = 0
+offset_left = 662.0
+offset_top = 501.0
+offset_right = 727.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(0.7245079, 0.9424689, 0.73679966, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.13800165, 0.2727432, 0.1722182, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("2_use5m")
+theme_override_font_sizes/font_size = 31
+text = "fri"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar3/fri"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("3_6t0ex")
+
+[node name="sat" type="Label" parent="calendar3"]
+layout_mode = 0
+offset_left = 767.0
+offset_top = 501.0
+offset_right = 832.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(1, 0.8165956, 0.8280293, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.6111212, 0, 0.2032282, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("2_use5m")
+theme_override_font_sizes/font_size = 31
+text = "sat"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar3/sat"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("3_6t0ex")
+
+[node name="sun" type="Label" parent="calendar3"]
+layout_mode = 0
+offset_left = 874.0
+offset_top = 501.0
+offset_right = 939.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(1, 0.8165956, 0.8280293, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.6111212, 0, 0.2032282, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("2_use5m")
+theme_override_font_sizes/font_size = 31
+text = "sun"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar3/sun"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("3_6t0ex")
+
+[node name="calendar4" type="Control" parent="."]
+anchors_preset = 0
+offset_top = -42.0
+offset_right = 40.0
+offset_bottom = -2.0
+
+[node name="mon" type="Label" parent="calendar4"]
+layout_mode = 0
+offset_left = 237.0
+offset_top = 501.0
+offset_right = 302.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.4875015, 0.7177743, 0.8137968, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("2_use5m")
+theme_override_font_sizes/font_size = 31
+text = "mon"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar4/mon"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("3_6t0ex")
+
+[node name="tue" type="Label" parent="calendar4"]
+layout_mode = 0
+offset_left = 342.0
+offset_top = 501.0
+offset_right = 407.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.4875015, 0.7177743, 0.8137968, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("2_use5m")
+theme_override_font_sizes/font_size = 31
+text = "tue"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar4/tue"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("3_6t0ex")
+
+[node name="wed" type="Label" parent="calendar4"]
+layout_mode = 0
+offset_left = 447.0
+offset_top = 501.0
+offset_right = 512.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.4875015, 0.7177743, 0.8137968, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("2_use5m")
+theme_override_font_sizes/font_size = 31
+text = "wed"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar4/wed"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("3_6t0ex")
+
+[node name="thu" type="Label" parent="calendar4"]
+layout_mode = 0
+offset_left = 556.0
+offset_top = 501.0
+offset_right = 621.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.4875015, 0.7177743, 0.8137968, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("2_use5m")
+theme_override_font_sizes/font_size = 31
+text = "thu"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar4/thu"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("3_6t0ex")
+
+[node name="fri" type="Label" parent="calendar4"]
+layout_mode = 0
+offset_left = 662.0
+offset_top = 501.0
+offset_right = 727.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(0.7245079, 0.9424689, 0.73679966, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.13800165, 0.2727432, 0.1722182, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("2_use5m")
+theme_override_font_sizes/font_size = 31
+text = "fri"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar4/fri"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("3_6t0ex")
+
+[node name="sat" type="Label" parent="calendar4"]
+layout_mode = 0
+offset_left = 767.0
+offset_top = 501.0
+offset_right = 832.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(1, 0.8165956, 0.8280293, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.6111212, 0, 0.2032282, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("2_use5m")
+theme_override_font_sizes/font_size = 31
+text = "sat"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar4/sat"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("3_6t0ex")
+
+[node name="sun" type="Label" parent="calendar4"]
+layout_mode = 0
+offset_left = 874.0
+offset_top = 501.0
+offset_right = 939.0
+offset_bottom = 533.0
+theme_override_colors/font_color = Color(1, 0.8165956, 0.8280293, 1)
+theme_override_colors/font_shadow_color = Color(0.5372549, 0.5529412, 0.84705883, 1)
+theme_override_colors/font_outline_color = Color(0.6111212, 0, 0.2032282, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 3
+theme_override_constants/shadow_outline_size = 6
+theme_override_fonts/font = ExtResource("2_use5m")
+theme_override_font_sizes/font_size = 31
+text = "sun"
+horizontal_alignment = 1
+
+[node name="x" type="Sprite2D" parent="calendar4/sun"]
+visible = false
+position = Vector2(34, 78)
+scale = Vector2(0.435, 0.435)
+texture = ExtResource("3_6t0ex")

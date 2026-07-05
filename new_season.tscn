@@ -1,0 +1,229 @@
+[gd_scene load_steps=11 format=3 uid="uid://bkgylq8h5pc55"]
+
+[ext_resource type="Texture2D" uid="uid://cx4uf8pnj37ao" path="res://assets/spring.png" id="1_ocddr"]
+[ext_resource type="FontFile" uid="uid://byjpr4xf5275s" path="res://assets/07nikumaru.ttf" id="2_m043x"]
+[ext_resource type="Texture2D" uid="uid://b646nmmv1b3ua" path="res://assets/summer.png" id="3_4og8i"]
+[ext_resource type="Texture2D" uid="uid://bx6n34qappxcq" path="res://assets/pepper_container.png" id="4_g2qfq"]
+[ext_resource type="Texture2D" uid="uid://dn3ox73jpy2j1" path="res://assets/autumn.png" id="4_vy83j"]
+[ext_resource type="Texture2D" uid="uid://c42vxjorndeso" path="res://assets/winter.png" id="5_x22ry"]
+[ext_resource type="Texture2D" uid="uid://clx44acsfr5xv" path="res://assets/pineapple_container.png" id="6_dnob1"]
+[ext_resource type="Script" uid="uid://fsp313kplgr2" path="res://new_season.gd" id="6_nsscript"]
+[ext_resource type="Texture2D" uid="uid://c1v3bff71ibl7" path="res://assets/corn_container.png" id="8_2ru6e"]
+[ext_resource type="Texture2D" uid="uid://do2pi5550d5f7" path="res://assets/ham_container.png" id="10_1nw6m"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("6_nsscript")
+
+[node name="Spring" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_ocddr")
+expand_mode = 1
+
+[node name="Season" type="Label" parent="Spring"]
+layout_mode = 0
+offset_left = 282.0
+offset_top = 252.0
+offset_right = 889.0
+offset_bottom = 383.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(1.3308153e-05, 0.64349556, 0.23617777, 1)
+theme_override_colors/font_outline_color = Color(0.2281138, 0.459691, 0.25389478, 1)
+theme_override_constants/shadow_offset_x = 7
+theme_override_constants/shadow_offset_y = 7
+theme_override_constants/outline_size = 20
+theme_override_constants/shadow_outline_size = 20
+theme_override_fonts/font = ExtResource("2_m043x")
+theme_override_font_sizes/font_size = 130
+text = "Spring"
+horizontal_alignment = 1
+
+[node name="new" type="Label" parent="Spring"]
+visible = false
+layout_mode = 0
+offset_left = 127.0
+offset_top = 166.0
+offset_right = 1042.0
+offset_bottom = 297.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.03137255, 0.61960787, 0.23921569, 1)
+theme_override_colors/font_outline_color = Color(0.22745098, 0.45882353, 0.25490198, 1)
+theme_override_constants/shadow_offset_x = 7
+theme_override_constants/shadow_offset_y = 7
+theme_override_constants/outline_size = 20
+theme_override_constants/shadow_outline_size = 20
+theme_override_fonts/font = ExtResource("2_m043x")
+theme_override_font_sizes/font_size = 130
+text = "new topping!"
+horizontal_alignment = 1
+
+[node name="PepperContainer" type="Sprite2D" parent="Spring/new"]
+position = Vector2(464.00006, 277)
+scale = Vector2(1.6800025, 1.6800025)
+texture = ExtResource("4_g2qfq")
+
+[node name="Summer" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_4og8i")
+expand_mode = 1
+
+[node name="Season" type="Label" parent="Summer"]
+layout_mode = 0
+offset_left = 282.0
+offset_top = 252.0
+offset_right = 889.0
+offset_bottom = 383.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.9999996, 0.5530626, 0.7244125, 1)
+theme_override_colors/font_outline_color = Color(1, 0.56078434, 0.7294118, 1)
+theme_override_constants/shadow_offset_x = 7
+theme_override_constants/shadow_offset_y = 7
+theme_override_constants/outline_size = 20
+theme_override_constants/shadow_outline_size = 20
+theme_override_fonts/font = ExtResource("2_m043x")
+theme_override_font_sizes/font_size = 130
+text = "Summer"
+horizontal_alignment = 1
+
+[node name="new" type="Label" parent="Summer"]
+visible = false
+layout_mode = 0
+offset_left = 127.0
+offset_top = 166.0
+offset_right = 1042.0
+offset_bottom = 297.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(1, 0.5529412, 0.7254902, 1)
+theme_override_colors/font_outline_color = Color(1, 0.56078434, 0.7294118, 1)
+theme_override_constants/shadow_offset_x = 7
+theme_override_constants/shadow_offset_y = 7
+theme_override_constants/outline_size = 20
+theme_override_constants/shadow_outline_size = 20
+theme_override_fonts/font = ExtResource("2_m043x")
+theme_override_font_sizes/font_size = 130
+text = "new topping!"
+horizontal_alignment = 1
+
+[node name="PineappleContainer" type="Sprite2D" parent="Summer/new"]
+position = Vector2(464.00006, 277)
+scale = Vector2(1.6800025, 1.6800025)
+texture = ExtResource("6_dnob1")
+
+[node name="Fall" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_vy83j")
+expand_mode = 1
+
+[node name="Season" type="Label" parent="Fall"]
+layout_mode = 0
+offset_left = 282.0
+offset_top = 252.0
+offset_right = 889.0
+offset_bottom = 383.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.801127, 0.5663645, 0.4407914, 1)
+theme_override_colors/font_outline_color = Color(0.56974673, 0.3686966, 0.25913417, 1)
+theme_override_constants/shadow_offset_x = 7
+theme_override_constants/shadow_offset_y = 7
+theme_override_constants/outline_size = 20
+theme_override_constants/shadow_outline_size = 20
+theme_override_fonts/font = ExtResource("2_m043x")
+theme_override_font_sizes/font_size = 130
+text = "Fall"
+horizontal_alignment = 1
+
+[node name="new" type="Label" parent="Fall"]
+visible = false
+layout_mode = 0
+offset_left = 127.0
+offset_top = 166.0
+offset_right = 1042.0
+offset_bottom = 297.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.8, 0.5647059, 0.4392157, 1)
+theme_override_colors/font_outline_color = Color(0.5686275, 0.36862746, 0.25882354, 1)
+theme_override_constants/shadow_offset_x = 7
+theme_override_constants/shadow_offset_y = 7
+theme_override_constants/outline_size = 20
+theme_override_constants/shadow_outline_size = 20
+theme_override_fonts/font = ExtResource("2_m043x")
+theme_override_font_sizes/font_size = 130
+text = "new topping!"
+horizontal_alignment = 1
+
+[node name="CornContainer" type="Sprite2D" parent="Fall/new"]
+position = Vector2(464.00006, 277)
+scale = Vector2(1.6800025, 1.6800025)
+texture = ExtResource("8_2ru6e")
+
+[node name="Winter" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5_x22ry")
+expand_mode = 1
+
+[node name="Season" type="Label" parent="Winter"]
+layout_mode = 0
+offset_left = 282.0
+offset_top = 252.0
+offset_right = 889.0
+offset_bottom = 383.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(6.4495207e-06, 0.5034531, 0.67338175, 1)
+theme_override_colors/font_outline_color = Color(0.2841513, 0.78330153, 0.99999815, 1)
+theme_override_constants/shadow_offset_x = 7
+theme_override_constants/shadow_offset_y = 7
+theme_override_constants/outline_size = 20
+theme_override_constants/shadow_outline_size = 20
+theme_override_fonts/font = ExtResource("2_m043x")
+theme_override_font_sizes/font_size = 130
+text = "Winter"
+horizontal_alignment = 1
+
+[node name="new" type="Label" parent="Winter"]
+visible = false
+layout_mode = 0
+offset_left = 127.0
+offset_top = 166.0
+offset_right = 1042.0
+offset_bottom = 297.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(6.4495207e-06, 0.5034531, 0.67338175, 1)
+theme_override_colors/font_outline_color = Color(0.2841513, 0.78330153, 0.99999815, 1)
+theme_override_constants/shadow_offset_x = 7
+theme_override_constants/shadow_offset_y = 7
+theme_override_constants/outline_size = 20
+theme_override_constants/shadow_outline_size = 20
+theme_override_fonts/font = ExtResource("2_m043x")
+theme_override_font_sizes/font_size = 130
+text = "new topping!"
+horizontal_alignment = 1
+
+[node name="HamContainer" type="Sprite2D" parent="Winter/new"]
+position = Vector2(464.00006, 277)
+scale = Vector2(1.6800025, 1.6800025)
+texture = ExtResource("10_1nw6m")

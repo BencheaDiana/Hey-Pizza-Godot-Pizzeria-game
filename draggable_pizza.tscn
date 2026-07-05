@@ -1,0 +1,28 @@
+[gd_scene load_steps=5 format=3 uid="uid://vm1dnlmw8l4b"]
+
+[ext_resource type="Texture2D" uid="uid://dxwvgabj3tolh" path="res://normal_dough_hotsauce.png" id="1_eao6m"]
+[ext_resource type="Script" uid="uid://cfm5qpgaqwdq0" path="res://draggable_pizza.gd" id="1_sr0rn"]
+[ext_resource type="Texture2D" uid="uid://band3nm5mpja4" path="res://cheese_raw.png" id="5_jtd1p"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_xpu04"]
+radius = 136.0
+height = 416.0
+
+[node name="DraggablePizza" type="Area2D"]
+script = ExtResource("1_sr0rn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_xpu04")
+
+[node name="Dough" type="Sprite2D" parent="."]
+texture = ExtResource("1_eao6m")
+
+[node name="Sauce" type="Sprite2D" parent="."]
+
+[node name="Cheese" type="Sprite2D" parent="."]
+texture = ExtResource("5_jtd1p")
+
+[node name="ToppingsPivot" type="Node2D" parent="."]
+
+[connection signal="input_event" from="." to="." method="_on_input_event"]

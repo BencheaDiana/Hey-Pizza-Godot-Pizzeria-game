@@ -1,0 +1,94 @@
+[gd_scene load_steps=9 format=3 uid="uid://1ngkqojwo3i8"]
+
+[ext_resource type="Script" uid="uid://b7cmd25ht6w4b" path="res://serving_scene.gd" id="1_pekav"]
+[ext_resource type="Texture2D" uid="uid://b1f6u6sslw5nw" path="res://assets/serve_bg.png" id="2_bg"]
+[ext_resource type="Texture2D" uid="uid://ctpeqikb6ke0h" path="res://assets/drink_machine_bg.png" id="3_disp"]
+[ext_resource type="Texture2D" uid="uid://cpho34vtoc3pq" path="res://assets/tray_back.png" id="4_trayb"]
+[ext_resource type="Texture2D" uid="uid://crt4rwyiju6ga" path="res://assets/ticket_tray_slot.png" id="5_tslot"]
+[ext_resource type="Texture2D" uid="uid://ck1wgsejtoygr" path="res://assets/plate.png" id="6_plate"]
+[ext_resource type="Texture2D" uid="uid://dkyd705ub1jy6" path="res://assets/drink_tray_slot.png" id="7_dslot"]
+[ext_resource type="Texture2D" uid="uid://pe37cdl6m2ks" path="res://assets/tray_front.png" id="8_trayf"]
+
+[node name="ServingScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_pekav")
+
+[node name="BgImage" type="TextureRect" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_bg")
+expand_mode = 1
+
+[node name="DispenserImg" type="TextureRect" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("3_disp")
+expand_mode = 1
+
+[node name="TrayBack" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 60.0
+offset_top = -78.0
+offset_right = 1212.0
+offset_bottom = 570.0
+scale = Vector2(1.15, 1.15)
+mouse_filter = 2
+texture = ExtResource("4_trayb")
+expand_mode = 1
+
+[node name="TicketSlotImg" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 60.000004
+offset_right = 1212.0
+offset_bottom = 648.0
+scale = Vector2(1.15, 0.98999983)
+mouse_filter = 2
+texture = ExtResource("5_tslot")
+expand_mode = 1
+
+[node name="PlateImg" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 60.0
+offset_top = -78.0
+offset_right = 1212.0
+offset_bottom = 570.0
+scale = Vector2(1.15, 1.15)
+mouse_filter = 2
+texture = ExtResource("6_plate")
+expand_mode = 1
+
+[node name="DrinkSlotImg" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 60.0
+offset_top = -78.0
+offset_right = 1212.0
+offset_bottom = 570.0
+scale = Vector2(1.15, 1.15)
+mouse_filter = 2
+texture = ExtResource("7_dslot")
+expand_mode = 1
+
+[node name="TrayFront" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 60.0
+offset_top = -78.0
+offset_right = 1212.0
+offset_bottom = 570.0
+scale = Vector2(1.15, 1.15)
+mouse_filter = 2
+texture = ExtResource("8_trayf")
+expand_mode = 1

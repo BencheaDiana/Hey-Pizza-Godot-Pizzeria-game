@@ -1,0 +1,25 @@
+digraph lifecycle {
+  rankdir=TB; bgcolor="white"; nodesep=0.5; ranksep=0.45;
+  node [fontname="DejaVu Sans", fontsize=11, shape=box, style="rounded,filled", penwidth=1.5, margin="0.20,0.10"];
+  edge [fontname="DejaVu Sans", fontsize=9, color="#555555"];
+
+  start [shape=circle, label="", width=0.20, style=filled, fillcolor="#2E7D55", color="#2E7D55"];
+  Gen    [label="Generate order\nGlobal.create_order()",            fillcolor="#E8F0FE", color="#3D5A80"];
+  Ticket [label="Display on ticket\n(ticket_card · OrderHUD)",       fillcolor="#E8F0FE", color="#3D5A80"];
+  Build  [label="Build pizza\n(BuildingScene)",                      fillcolor="#E8F0FE", color="#3D5A80"];
+  Bake   [label="Bake pizza\n(BakingScene — oven)",                  fillcolor="#E8F0FE", color="#3D5A80"];
+  Serve  [label="Serve order + drink\n(ServingScene)",               fillcolor="#E8F0FE", color="#3D5A80"];
+  Score  [label="Grade order\nGlobal.serve_specific_order()",        fillcolor="#D8F3E3", color="#2E7D55"];
+  done   [shape=doublecircle, label="", width=0.20, style=filled, fillcolor="#2E7D55", color="#2E7D55"];
+
+  start -> Gen -> Ticket -> Build -> Bake -> Serve -> Score -> done;
+
+  node [shape=note, fillcolor="#FCEFCF", color="#B5731A", fontsize=9];
+  a1 [label="active_orders\n(+ patience timer)"];
+  a2 [label="completed_pizzas"];
+  a3 [label="baked_pizzas"];
+  a4 [label="cash · points · rank\n achievements"];
+  edge [style=dashed, color="#B5731A", arrowhead=none, constraint=false];
+  Gen -> a1; Build -> a2; Bake -> a3; Score -> a4;
+  { rank=same; Gen; a1 } { rank=same; Build; a2 } { rank=same; Bake; a3 } { rank=same; Score; a4 }
+}

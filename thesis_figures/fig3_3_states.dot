@@ -1,0 +1,43 @@
+digraph states {
+  rankdir=TB; bgcolor="white"; nodesep=0.45; ranksep=0.6;
+  node [fontname="DejaVu Sans", fontsize=11, shape=box, style="rounded,filled", penwidth=1.5, margin="0.16,0.09"];
+  edge [fontname="DejaVu Sans", fontsize=9, color="#555555"];
+
+  Start   [label="StartMenu",   fillcolor="#EFE3F5", color="#7A4F9E"];
+  Load    [label="LoadScene",   fillcolor="#EFE3F5", color="#7A4F9E"];
+  Options [label="OptionsScene", fillcolor="#EFE3F5", color="#7A4F9E"];
+
+  subgraph cluster_day {
+    label="Working day — free switching via the NavBar";
+    fontname="DejaVu Sans"; fontsize=10; fontcolor="#3D5A80"; style="rounded,dashed"; color="#9DB4D0";
+    Order [label="Order",    fillcolor="#E8F0FE", color="#3D5A80"];
+    Build [label="Building", fillcolor="#E8F0FE", color="#3D5A80"];
+    Bake  [label="Baking",   fillcolor="#E8F0FE", color="#3D5A80"];
+    Serve [label="Serving",  fillcolor="#E8F0FE", color="#3D5A80"];
+    edge [dir=both, color="#3D5A80"];
+    Order -> Build -> Bake -> Serve;
+    { rank=same; Order; Build; Bake; Serve; }
+  }
+
+  Table      [label="Table\n(order rating)", fillcolor="#E8F0FE", color="#3D5A80"];
+  DayResults [label="DayResults",            fillcolor="#D8F3E3", color="#2E7D55"];
+  Shop       [label="Shop",                  fillcolor="#D8F3E3", color="#2E7D55"];
+  Saturday   [label="Saturday\n(runner minigame)", fillcolor="#FCE1D6", color="#C8633A"];
+  Sunday     [label="Sunday\n(swirl minigame)",   fillcolor="#FCE1D6", color="#C8633A"];
+
+  Start -> Load    [label="Play"];
+  Start -> Options [label="Settings", style=dashed];
+  Load  -> Start   [label="Back", style=dashed, constraint=false];
+  Load  -> Order   [label="new / continue game"];
+
+  Serve -> Table   [label="order served", color="#2E7D55"];
+  Table -> Order   [label="continue", style=dashed, constraint=false];
+
+  Serve -> DayResults [label="day ends", color="#2E7D55"];
+  DayResults -> Shop  [label="continue"];
+  Shop -> Order    [label="next day (weekday)", constraint=false];
+  Shop -> Saturday [label="next day (Sat.)"];
+  Shop -> Sunday   [label="next day (Sun.)"];
+  Saturday -> Order [label="weekend over", style=dashed, constraint=false];
+  Sunday   -> Order [label="weekend over", style=dashed, constraint=false];
+}
